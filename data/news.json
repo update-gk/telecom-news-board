@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-11-28T17:27:35.317917+00:00",
+  "generated_at": "2026-11-28T23:31:27.270639+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
+      "title": "ahamo、11月30日に臨時メンテナンス　新規契約や一部スマホの購入を一時停止",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
+      "date": "2026-11-28T23:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "trouble",
+      "catLabel": "障害・不具合",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/161/ahamo.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159288.html",
+      "title": "Google「Gemini Canvas」、Webアプリやクイズを作成できる4つの活用法を紹介",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159288.html",
+      "date": "2026-11-28T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/288/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2158809.html",
+      "title": "ドコモの「推し活」応援金が総額2.3億円突破、日常のdポイント利用実態も公表",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2158809.html",
+      "date": "2026-11-28T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2158/809/dpoint.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news018.html",
       "title": "駅の「自動改札機」にたくさんリーダーが付くのはなぜなのか　ヒントは「分かりやすさ」？",
@@ -366,28 +399,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_4wa4kb3w124731-01.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news068.html",
-      "title": "ライカ監修カメラ搭載「Xiaomi 17T Pro」がセールで14％オフの11万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news068.html",
-      "date": "2026-11-27T03:42:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_x7k9p2m4124000-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news067.html",
-      "title": "エントリースマホ「arrows We3（8GB＋128GB）」が21％オフの4万4990円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news067.html",
-      "date": "2026-11-27T03:32:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_8k3m9p2x121600-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159875.html",
       "title": "シャオミの「Xiaomi 18 Pro」シリーズが本日27日に発売、学割や下取りキャンペーンも",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2159875.html",
@@ -630,17 +641,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2157/916/01n2.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159461.html",
-      "title": "1Passwordに不正アクセス、一部顧客の氏名など流出も保管庫への影響なし",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159461.html",
-      "date": "2026-11-26T04:07:13+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/461/00.jpg"
-    },
-    {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
       "title": "Xのデータ利活用に関する包括的なパートナーシップ契約を締結",
       "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
@@ -650,28 +650,6 @@
       "catLabel": "その他",
       "carrier": "au/KDDI",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159457.html",
-      "title": "「povo2.0」で増量祭がスタート、対象トッピングが30日まで＋15GB",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159457.html",
-      "date": "2026-11-26T03:48:22+00:00",
-      "sourceKey": "ktai",
-      "catKey": "mvno",
-      "catLabel": "MVNO・格安SIM",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/457/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159302.html",
-      "title": "PayPay、「PayPayマネーライトの現金化は規約違反」注意呼びかけ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159302.html",
-      "date": "2026-11-26T03:25:18+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/302/pay01.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/support/product_update/m51g/index.html",
