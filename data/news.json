@@ -1,7 +1,84 @@
 {
-  "generated_at": "2026-11-28T23:31:27.270639+00:00",
+  "generated_at": "2026-11-29T06:52:11.435653+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news011.html",
+      "title": "閉じて6.6型、開いて8.1型の折りたたみ「motorola razr fold」が7万4980円引きで販売中",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news011.html",
+      "date": "2026-11-29T03:10:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/l_amazon_mm8iarji120800-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news010.html",
+      "title": "縦折りスマホの最上位モデル「motorola razr 60 ultra」が3万6345円引きに",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news010.html",
+      "date": "2026-11-29T02:59:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/l_amazon_mt3ij0gt115500-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
+      "title": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
+      "date": "2026-11-29T02:30:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news004.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news003.html",
+      "title": "楽天モバイル販売ランキング：「iPhone 17e」が1カ月で首位に返り咲き、7位以下は4機種が入れ替わる【2026年10月】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news003.html",
+      "date": "2026-11-29T02:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "楽天モバイル",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news003.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news008.html",
+      "title": "au販売ランキング：新発売の「Xperia 10 VIII」が初登場5位、「iPhone Duo」は？【2026年10月】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news008.html",
+      "date": "2026-11-29T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "au/KDDI",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news008.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news007.html",
+      "title": "楽天市場で中古「Google Pixel 8a（128GB）」販売中　3万8000円から",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news007.html",
+      "date": "2026-11-29T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "楽天モバイル",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/l_asa_rakutenP8_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
+      "title": "Google「Gemini Notebook」のフラッシュカード機能が強化、画像挿入や復習通知に対応",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
+      "date": "2026-11-29T00:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/149/gemini.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
       "title": "ahamo、11月30日に臨時メンテナンス　新規契約や一部スマホの購入を一時停止",
@@ -322,17 +399,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/984/main.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news076.html",
-      "title": "通話とSMSだけの「INFOBAR ZERO」は若者に刺さるか？　米国のダムフォンブームが日本で起きない理由",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news076.html",
-      "date": "2026-11-27T05:15:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news076.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159910.html",
       "title": "衛星通信とドローン活用で圏外エリアでもクマ検知、KDDIが実証成功",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2159910.html",
@@ -344,39 +410,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/910/main.png"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news073.html",
-      "title": "「OttoAibox P3 Pro」「Ottocast Play2Video Ultra」などが最大45％オフ：Amazonブラックフライデー",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news073.html",
-      "date": "2026-11-27T04:22:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_asa_Ottocast_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news063.html",
-      "title": "Nothingが最大40％オフの「ブラックフライデーセール」開催　スマホ、イヤフォン、ウォッチがお得に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news063.html",
-      "date": "2026-11-27T04:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_asa_Nothing_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news071.html",
-      "title": "1万mAh大容量バッテリー搭載の「REDMI Note 17 Pro Max 5G」が17％オフの6万6481円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news071.html",
-      "date": "2026-11-27T03:55:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_a8k3m9p2125400-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159885.html",
       "title": "Android版「東京消防庁公式アプリ」に脆弱性、アップデートを呼びかけ",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2159885.html",
@@ -386,17 +419,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/885/01.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news070.html",
-      "title": "独自の冷却システム搭載「Xiaomi POCO X8 Pro（8GB＋256GB）」が31％オフの5万4980円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news070.html",
-      "date": "2026-11-27T03:48:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_4wa4kb3w124731-01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159875.html",
@@ -628,17 +650,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/471/cont0.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/topic/special/2157916.html",
-      "title": "カメラ・薄型軽量・タフネスの進化で日常のストレスはどこまで減るか？　「AQUOS sense11」実力検証[Sponsored]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2157916.html",
-      "date": "2026-11-26T04:08:28+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2157/916/01n2.jpg"
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
