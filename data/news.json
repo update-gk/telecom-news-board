@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-11-29T17:35:16.917376+00:00",
+  "generated_at": "2026-11-29T23:53:48.081791+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160121.html",
+      "title": "au損保、「GRAND CYCLE TOKYO 2026」に出展　自転車の青切符がテーマのクイズやアプリ「輪トレ」連携企画を実施",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160121.html",
+      "date": "2026-11-29T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160083.html",
       "title": "個人情報漏えい時代に手書きの「パスワードブック」を見直してみた",
@@ -366,17 +377,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news043.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news029.html",
-      "title": "アップル・iPhoneの「カメラ教授」が退職へ――生成AIを強化したiPhoneのカメラはどうなっていくのか",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news029.html",
-      "date": "2026-11-29T07:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mobile.gif"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
       "title": "Google「Gemini Notebook」のフラッシュカード機能が強化、画像挿入や復習通知に対応",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
@@ -694,17 +694,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/581/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159506.html",
-      "title": "「MOFT」公式オンラインストア、最大50％オフのブラックフライデーセール",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159506.html",
-      "date": "2026-11-26T06:41:49+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": null
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
