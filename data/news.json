@@ -1,72 +1,380 @@
 {
-  "generated_at": "2026-11-29T06:52:11.435653+00:00",
+  "generated_at": "2026-11-29T17:35:16.917376+00:00",
   "errors": [],
   "articles": [
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news011.html",
-      "title": "閉じて6.6型、開いて8.1型の折りたたみ「motorola razr fold」が7万4980円引きで販売中",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news011.html",
-      "date": "2026-11-29T03:10:00+00:00",
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160083.html",
+      "title": "個人情報漏えい時代に手書きの「パスワードブック」を見直してみた",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160083.html",
+      "date": "2026-11-29T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/083/1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/china/2160079.html",
+      "title": "ファーウェイがフラッグシップモデルを一新、冷却性能アップのゲーミングモデルも複数登場",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/china/2160079.html",
+      "date": "2026-11-29T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/079/wt261102.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
+      "title": "「iPad mini（A20 Pro）」を買ったッ!!!　薄さ・軽さ・有機ELがサイコー♪",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
+      "date": "2026-11-29T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/280/stptncs2026-11-30_thumbnail.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2158724.html",
+      "title": "「クラシル」アプリの対応でSiri AIが調理アシスタントに進化",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2158724.html",
+      "date": "2026-11-29T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2158/724/00.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news071.html",
+      "title": "充電の頻度を減らせる最大約100時間再生のヘッドフォン「Marshall Major V」がセールで26％オフの1万6980円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news071.html",
+      "date": "2026-11-29T14:29:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news071.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news070.html",
+      "title": "木製振動板で生音の質感を再現するとしたワイヤレスイヤフォン「Victor WOOD master」がセールで19％オフの3万4000円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news070.html",
+      "date": "2026-11-29T14:25:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news070.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news069.html",
+      "title": "周囲の騒音を気にせず音楽に没頭できるノイキャンイヤフォン「Bose QuietComfort Ultra Earbuds LE（第2世代）」がセールで23％オフの3万600円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news069.html",
+      "date": "2026-11-29T14:18:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news069.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news068.html",
+      "title": "水洗いできるIP57相当の完全ワイヤレスイヤフォン「オーディオテクニカ ATH-CKS50TW2」がセールで22％オフの1万7000円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news068.html",
+      "date": "2026-11-29T14:11:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news068.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news067.html",
+      "title": "iPhoneとAirPods、Apple Watchをまとめて充電できる「Anker MagGo Wireless Charging Station (Foldable 3-in-1) ピカチュウモデル」が31％オフの1万990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news067.html",
+      "date": "2026-11-29T09:21:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news067.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news066.html",
+      "title": "高負荷なゲームも快適に遊べる高性能スマホ「Xiaomi POCO X8 Pro（12GB＋512GB）」が16％オフの7万9980円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news066.html",
+      "date": "2026-11-29T09:15:00+00:00",
       "sourceKey": "itmedia",
       "catKey": "other",
       "catLabel": "その他",
       "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/l_amazon_mm8iarji120800-01.jpg"
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news066.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news010.html",
-      "title": "縦折りスマホの最上位モデル「motorola razr 60 ultra」が3万6345円引きに",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news010.html",
-      "date": "2026-11-29T02:59:00+00:00",
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news065.html",
+      "title": "発火リスクを抑えた安全性重視のモバイルバッテリー「Anker Nano Power Bank (MagGo, Plus)」が20％オフの9590円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news065.html",
+      "date": "2026-11-29T09:12:00+00:00",
       "sourceKey": "itmedia",
       "catKey": "other",
       "catLabel": "その他",
       "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/l_amazon_mt3ij0gt115500-01.jpg"
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news065.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
-      "title": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
-      "date": "2026-11-29T02:30:00+00:00",
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news064.html",
+      "title": "ポーチの小さなポケットにも入る薄型モバイルバッテリー「Anker Power Bank (10000mAh, 22.5W)」が28％オフの2890円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news064.html",
+      "date": "2026-11-29T09:08:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news064.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news063.html",
+      "title": "騒がしい場所でも音楽に集中できるノイキャンイヤフォン「WF-1000XM6」が10％オフの3万6000円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news063.html",
+      "date": "2026-11-29T09:06:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news063.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news062.html",
+      "title": "外出先でノートPCも充電できる大容量モバイルバッテリー「Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル)」が40％オフの1万790円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news062.html",
+      "date": "2026-11-29T09:04:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news062.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news061.html",
+      "title": "飛行機やオフィスの騒音を抑えたい人に向くノイキャンヘッドフォン「Bose QuietComfort Ultra Headphones LE（第2世代）」が33％オフの3万9999円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news061.html",
+      "date": "2026-11-29T08:59:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news061.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news060.html",
+      "title": "電車やカフェでも音楽に集中できるノイキャン対応イヤフォン「Anker Soundcore P31i」が25％オフの4490円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news060.html",
+      "date": "2026-11-29T08:58:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news060.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news059.html",
+      "title": "通勤電車の騒音を抑えて音楽に集中できるノイキャン対応イヤフォン「Anker Soundcore Liberty 5」が33％オフの9990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news059.html",
+      "date": "2026-11-29T08:56:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news059.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news058.html",
+      "title": "ノートPCの大きなACアダプターを置き換えられる小型充電器「Anker Nano II 65W」が40％オフの2690円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news058.html",
+      "date": "2026-11-29T08:55:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news058.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news057.html",
+      "title": "PCなしで手持ちのCDをスマホに取り込める「ロジテック CDレコーダー LDR-LSM2WWURDWH」が10％オフの8780円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news057.html",
+      "date": "2026-11-29T08:52:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news057.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news056.html",
+      "title": "スマホの写真をその場でプリントできる「KODAK Mini 2 Retro」が15％オフの1万3500円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news056.html",
+      "date": "2026-11-29T08:49:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news056.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news055.html",
+      "title": "iPhone 18 Proを15分で50％まで充電できるUSB充電器「Anker Nano Charger Neo (AVS対応,最大65W出力)」が25％オフの2990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news055.html",
+      "date": "2026-11-29T08:46:00+00:00",
       "sourceKey": "itmedia",
       "catKey": "device",
       "catLabel": "端末",
       "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news004.jpg"
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news055.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news003.html",
-      "title": "楽天モバイル販売ランキング：「iPhone 17e」が1カ月で首位に返り咲き、7位以下は4機種が入れ替わる【2026年10月】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news003.html",
-      "date": "2026-11-29T02:00:00+00:00",
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news054.html",
+      "title": "ガジェットポーチに収まる小型の2ポート充電器「CIO NovaPort DUOII 65W」が31％オフの3780円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news054.html",
+      "date": "2026-11-29T08:42:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news054.png"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news053.html",
+      "title": "ケーブルを別に持ち歩かずにノートPCを充電できる「UGREEN 160W 巻き取り式充電器」が31％オフの1万2317円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news053.html",
+      "date": "2026-11-29T08:41:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news053.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news052.html",
+      "title": "モバイルバッテリーとスマホを重ねて充電するのに便利な15cmケーブル「CIO 柔らかいシリコンケーブル USB-C CtoC 240W（0.15m）」が22％オフの1080円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news052.html",
+      "date": "2026-11-29T08:38:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news052.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news051.html",
+      "title": "デスク上の電源タップを減らせる薄型USB充電器「CIO NovaPort SLIM QUAD for DESK」が24％オフの4980円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news051.html",
+      "date": "2026-11-29T08:36:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news051.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news050.html",
+      "title": "デスク周りのコンセント不足を解消できる6-in-1電源タップ「Anker Nano Charging Station (6-in-1, 67W)」が29％オフの4990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news050.html",
+      "date": "2026-11-29T08:34:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news050.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news049.html",
+      "title": "Lightning端子のiPhoneやiPadを充電できる柔らかいケーブル「Anker PowerLine III Flow USB-C & ライトニング ケーブル 1.8m」が23％オフの1840円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news049.html",
+      "date": "2026-11-29T08:33:00+00:00",
       "sourceKey": "itmedia",
       "catKey": "device",
       "catLabel": "端末",
-      "carrier": "楽天モバイル",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news003.jpg"
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news049.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news008.html",
-      "title": "au販売ランキング：新発売の「Xperia 10 VIII」が初登場5位、「iPhone Duo」は？【2026年10月】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news008.html",
-      "date": "2026-11-29T01:00:00+00:00",
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news048.html",
+      "title": "スマホもノートPCも1本で充電できる100W対応ケーブル「エレコム USB Type-Cケーブル 1m MPA-CCECSS10BK」が21％オフの870円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news048.html",
+      "date": "2026-11-29T08:30:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news048.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news047.html",
+      "title": "ノートPCやiPadの急速充電に使える240W対応ケーブル「Anker Zolo USB-C & USB-C ケーブル (240W, 高耐久ナイロン) 1.0m」が37％オフの880円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news047.html",
+      "date": "2026-11-29T08:28:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news047.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news046.html",
+      "title": "ノートPCとスマホを1台でまとめて充電できる「エレコム 充電器 EC-AC10367BK」が21％オフの2762円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news046.html",
+      "date": "2026-11-29T07:53:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news046.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news045.html",
+      "title": "バッグの中で絡まりにくいシリコンケーブル「Anker USB-C ＆ USB-A ケーブル (Flow) 1.8m」が28％オフの1079円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news045.html",
+      "date": "2026-11-29T07:51:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news045.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news044.html",
+      "title": "1台でノートPCとスマホをまとめて充電できる「Anker Nano Charger (70W, 3 Ports)」が33％オフの3990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news044.html",
+      "date": "2026-11-29T07:45:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news044.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news043.html",
+      "title": "充電器とケーブルを一緒に持ち歩かなくて済む「Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル)」が33％オフの5990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news043.html",
+      "date": "2026-11-29T07:43:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news043.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news029.html",
+      "title": "アップル・iPhoneの「カメラ教授」が退職へ――生成AIを強化したiPhoneのカメラはどうなっていくのか",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news029.html",
+      "date": "2026-11-29T07:00:00+00:00",
       "sourceKey": "itmedia",
       "catKey": "device",
       "catLabel": "端末",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/cover_news008.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/29/news007.html",
-      "title": "楽天市場で中古「Google Pixel 8a（128GB）」販売中　3万8000円から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/29/news007.html",
-      "date": "2026-11-29T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "楽天モバイル",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/29/l_asa_rakutenP8_01.jpg"
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mobile.gif"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
@@ -113,72 +421,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2158/809/dpoint.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news018.html",
-      "title": "駅の「自動改札機」にたくさんリーダーが付くのはなぜなのか　ヒントは「分かりやすさ」？",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news018.html",
-      "date": "2026-11-28T05:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/cover_news018.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news017.html",
-      "title": "高負荷なゲームも快適に遊べる「POCO F9 Ultra」がセールで12％オフの14万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news017.html",
-      "date": "2026-11-28T02:33:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/l_amazon_a7K9mP2x113200-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news016.html",
-      "title": "ダイソーで330円の「ハンドストラップケーブル」を試す　使い方をアレンジするとケーブルを探す手間が省けていい",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news016.html",
-      "date": "2026-11-28T02:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/cover_news016.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news015.html",
-      "title": "11型「iPad Air（M4）」128GBモデルが10％引きの11万6800円で販売中",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news015.html",
-      "date": "2026-11-28T01:22:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/l_amazon_t1kzysbh102100-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news013.html",
-      "title": "ドコモ販売ランキング：「iPhone 18 Pro」が首位に浮上、「Xperia 10 VIII」と「moto g37」が初登場【2026年10月】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news013.html",
-      "date": "2026-11-28T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/cover_news013.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news004.html",
-      "title": "【3COINS】880円の「縦長サコッシュ」　大きめスマホも収納OK、はっ水加工付き",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news004.html",
-      "date": "2026-11-28T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/l_asa_100item_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160011.html",
       "title": "モンストやウマ娘のWebストアでの支払いに「d払い」を使うと抽選でdポイントをプレゼント",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2160011.html",
@@ -212,50 +454,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/550/01-1.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news001.html",
-      "title": "空冷ファン内蔵スマホが当たり前に？　vivo「iQOO Neo12」は185Hz表示と9000mAhバッテリーでゲーム特化",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news001.html",
-      "date": "2026-11-27T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/28/cover_news001.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/28/news014.html",
-      "title": "モトローラが“型落ちの最上位”「signature」を投入する狙い　切り札の「コンシェルジュ」で勝負",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/28/news014.html",
-      "date": "2026-11-27T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news078.html",
-      "title": "au、発売直後の「AQUOS sense11（128GB）」を2年間2万円台から発売",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news078.html",
-      "date": "2026-11-27T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_asa_sumaotoku_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news082.html",
-      "title": "KDDI、楽天モバイル向けローミングエリアのマップ更新　12月以降は地方都市の中心部で終了へ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news082.html",
-      "date": "2026-11-27T12:40:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news082.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160113.html",
       "title": "マネックス証券の漏えいはメアド112万件、本人確認書類流出に見舞金5000円",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2160113.html",
@@ -265,72 +463,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/113/00.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news092.html",
-      "title": "ソースネクストが6980円の「DIGI＋スマートウォッチ02」発売　心拍・睡眠計測や100種類以上の運動モードに対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news092.html",
-      "date": "2026-11-27T10:34:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_asa_sourcenext_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news091.html",
-      "title": "ブラックフライデーで安く買えるGalaxy製品は？　S26 UltraやZ Fold8 Ultra、Galaxy Tabの注目モデルと選び方",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news091.html",
-      "date": "2026-11-27T10:15:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news090.html",
-      "title": "12GBメモリ＋7000mAhバッテリー搭載「motorola edge 70 fusion」が13％オフの6万2820円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news090.html",
-      "date": "2026-11-27T09:51:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_k67m2p9x4184500-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news087.html",
-      "title": "ブラックフライデーで安くなっているApple製品まとめ　iPhone Airは23％オフの14万5900円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news087.html",
-      "date": "2026-11-27T09:40:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news087.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news088.html",
-      "title": "7000mAhバッテリー搭載の「OPPO Reno15 A（8GB＋128GB）」が19％オフの5万2633円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news088.html",
-      "date": "2026-11-27T09:37:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_k9m2p7x4183612-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news086.html",
-      "title": "光学10倍超望遠や2億画素カメラ搭載の「OPPO Find X9 Ultra」が24％オフの20万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news086.html",
-      "date": "2026-11-27T09:31:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_amazon_k8m3p9x2182600-01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160084.html",
@@ -344,17 +476,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/084/main.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news085.html",
-      "title": "ベルキン、iPhone 18 Proシリーズ対応アクセサリー他50製品以上が最大38％オフ：Amazonブラックフライデー",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news085.html",
-      "date": "2026-11-27T08:55:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/l_asa_Belkin_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160050.html",
       "title": "Prime Video、12月は嵐やHANAのライブ映像など",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2160050.html",
@@ -364,28 +485,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/050/main.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/26/news081.html",
-      "title": "ソフトバンクの「AQUOS sense11」、MNPだと2年24円に【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/26/news081.html",
-      "date": "2026-11-27T07:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ソフトバンク",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/26/l_asa_sumaotoku_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/27/news079.html",
-      "title": "初期iPhoneは「携帯電話としてあり得ない」と思った　ガングロギャルが教えてくれた“技術普及の絶対条件”",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news079.html",
-      "date": "2026-11-27T06:22:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/27/cover_news079.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159984.html",
@@ -606,50 +705,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159534.html",
-      "title": "UGREEN製品が最大56％オフ、Amazonブラックフライデーで　12月11日まで",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159534.html",
-      "date": "2026-11-26T06:19:48+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159523.html",
-      "title": "KDDIがX（旧Twiter）と包括契約、データ分析や法人サービスなど",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159523.html",
-      "date": "2026-11-26T06:07:03+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/523/kx.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159452.html",
-      "title": "楽天モバイルで「Galaxy Z Fold8/Flip8」購入で最大2.8万ポイントもらえる",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159452.html",
-      "date": "2026-11-26T04:18:24+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "楽天モバイル",
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159471.html",
-      "title": "アリババからAIボイスレコーダー「QwenNote A1」が発売、120言語の音声認識に対応",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159471.html",
-      "date": "2026-11-26T04:14:25+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/471/cont0.png"
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
