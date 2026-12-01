@@ -1,83 +1,611 @@
 {
-  "generated_at": "2026-11-30T22:15:57.661629+00:00",
+  "generated_at": "2026-12-01T15:30:45.764680+00:00",
   "errors": [],
   "articles": [
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/topic/special/2147106.html",
-      "title": "【連載第2回】au／UQ mobileユーザーなら知っておきたい「au PAY カード」のメリットとポイントのため方・つかい方[Sponsored]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2147106.html",
-      "date": "2026-11-30T21:30:00+00:00",
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161020.html",
+      "title": "クアルコムがロボットの開発拠点を日本に開設へ　フィジカルAIの社会実装目指す",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161020.html",
+      "date": "2026-12-01T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161012.html",
+      "title": "QTモバイルで「10周年大感謝祭」、月額最大1100円引き＆10分かけ放題が無料に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161012.html",
+      "date": "2026-12-01T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "price",
+      "catLabel": "料金プラン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/012/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160988.html",
+      "title": "Yahoo!ショッピングでiPhoneやiPadを販売、PayPayポイント還元でおトクに",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160988.html",
+      "date": "2026-12-01T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/988/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160971.html",
+      "title": "12月の「Ponta」キャンペーン、au PAY支払いでポイント最大20倍が当たるなど",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160971.html",
+      "date": "2026-12-01T15:00:00+00:00",
       "sourceKey": "ktai",
       "catKey": "campaign",
       "catLabel": "キャンペーン",
       "carrier": "au/KDDI",
-      "image": null
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/971/ponta.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2160091.html",
-      "title": "電子書籍人気ランキング（11月20日～11月26日）",
-      "link": "https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2160091.html",
-      "date": "2026-11-30T21:00:00+00:00",
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160958.html",
+      "title": "IIJmioで「回線セット特価」、モバイルルーターが500円、タブレットが2万4800円～",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160958.html",
+      "date": "2026-12-01T15:00:00+00:00",
       "sourceKey": "ktai",
       "catKey": "other",
       "catLabel": "その他",
       "carrier": null,
-      "image": null
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/958/redmi.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160614.html",
-      "title": "丈夫でスマホスタンドにもなるMagSafe対応カードケース「AMS-MAGCSZERO」シリーズ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160614.html",
-      "date": "2026-11-30T15:00:00+00:00",
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160870.html",
+      "title": "すかいらーくグループでdポイント2倍、アプリからの宅配・テイクアウトは5倍に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160870.html",
+      "date": "2026-12-01T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/870/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160858.html",
+      "title": "Wi-Fi 7や10GbEなデバイスが増えてきたので最新10GbEスイッチを増設した",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160858.html",
+      "date": "2026-12-01T15:00:00+00:00",
       "sourceKey": "ktai",
       "catKey": "other",
       "catLabel": "その他",
       "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/614/P1584241.jpg"
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/858/001.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html",
-      "title": "5Gスマホでも電話は4G？　VoLTEからVoNRへの進化",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html",
-      "date": "2026-11-30T15:00:00+00:00",
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2157965.html",
+      "title": "親のらくらくホンをスマホへ移行する",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2157965.html",
+      "date": "2026-12-01T15:00:00+00:00",
       "sourceKey": "ktai",
       "catKey": "other",
       "catLabel": "その他",
       "carrier": null,
-      "image": null
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2157/965/01-1.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159630.html",
-      "title": "ドコモ値上げは本日1日、最大550円値上げ/ahamoは3段階制へ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159630.html",
-      "date": "2026-11-30T15:00:00+00:00",
-      "sourceKey": "ktai",
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news078.html",
+      "title": "ソフトバンクがYahoo!ショッピングに出店　PayPayポイントをためてApple製品を購入できる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news078.html",
+      "date": "2026-12-01T12:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ソフトバンク",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/cover_news078.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news075.html",
+      "title": "楽天モバイルの海外ローミング「10GB」は同日改定のahamoに対抗できる？　名称から「最強」が消えた理由",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news075.html",
+      "date": "2026-12-01T12:00:00+00:00",
+      "sourceKey": "itmedia",
       "catKey": "price",
       "catLabel": "料金プラン",
       "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/630/docomo.jpg"
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/cover_news075.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2159274.html",
-      "title": "2026年のスマホ価格高騰が、将来新たな社会問題を生む……かもしれない",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2159274.html",
-      "date": "2026-11-30T15:00:00+00:00",
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news073.html",
+      "title": "携帯キャリア満足度で楽天モバイルが総合トップ、通信速度を除く項目で1位に　オリコン調査",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news073.html",
+      "date": "2026-12-01T10:35:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/l_asa_oriconME_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160994.html",
+      "title": "池袋のビックカメラで100人に1人がタダ、最大10万円　18日まで",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160994.html",
+      "date": "2026-12-01T10:33:21+00:00",
       "sourceKey": "ktai",
       "catKey": "other",
       "catLabel": "その他",
       "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/274/P1561459.jpg"
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/994/00.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160631.html",
-      "title": "アップルから赤が映えるApple WatchやAirPodsなど(RED)5製品が発表、20周年で12月1日発売",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160631.html",
-      "date": "2026-11-30T13:48:53+00:00",
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160995.html",
+      "title": "楽天モバイルが海外ローミングを「値上げゼロ」で増量する理由とは？　他社にはないメリットも強調",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160995.html",
+      "date": "2026-12-01T10:29:51+00:00",
+      "sourceKey": "ktai",
+      "catKey": "price",
+      "catLabel": "料金プラン",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/995/cont200.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160932.html",
+      "title": "グーグル、認証アプリ「Google Authenticator」の不具合を修正　iOS 27が対象",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160932.html",
+      "date": "2026-12-01T08:57:19+00:00",
+      "sourceKey": "ktai",
+      "catKey": "trouble",
+      "catLabel": "障害・不具合",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/932/google.png"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news072.html",
+      "title": "iOS版「Google Authenticator」が起動直後にクラッシュする不具合　修正版配信",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news072.html",
+      "date": "2026-12-01T08:13:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "trouble",
+      "catLabel": "障害・不具合",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/cover_news072.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160886.html",
+      "title": "IIJmioで「スマホ大特価セール」1月4日まで、乗り換えで1980円から iPhoneやGalaxyも",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160886.html",
+      "date": "2026-12-01T08:06:49+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/886/se2.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160890.html",
+      "title": "「Siriに話しかけて買い物」、GlanceがiPhoneアプリを来年投入――AIが商品提案から決済まで対応",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160890.html",
+      "date": "2026-12-01T07:14:56+00:00",
       "sourceKey": "ktai",
       "catKey": "device",
       "catLabel": "端末",
       "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/631/01.jpg"
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160885.html",
+      "title": "IIJmio、FCNT・motorola純正充電器やUGREEN製バッテリー・NASなど11製品を発売",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160885.html",
+      "date": "2026-12-01T06:54:39+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/885/iijmio.png"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news070.html",
+      "title": "Amazonで整備済み「Pixel 9a（128GB）」が約6.4万円　多彩なAI機能を搭載【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news070.html",
+      "date": "2026-12-01T06:52:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/l_asa_Amazonmoto_01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news066.html",
+      "title": "楽天モバイル、海外ローミングを月2GBから10GBにアップ　機内ローミングにも対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news066.html",
+      "date": "2026-12-01T05:44:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/cover_news066.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160857.html",
+      "title": "楽天モバイルが海外ローミング10GB無料へ、「Rakuten Mobileボーダレスプログラム」発表",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160857.html",
+      "date": "2026-12-01T05:28:38+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/857/cont100.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news064.html",
+      "title": "楽天ペイ、条件達成で最大1万ポイント当たる＆全額還元などの「冬のおトクが盛りだくさん祭」開催",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news064.html",
+      "date": "2026-12-01T05:12:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "楽天モバイル",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/l_asa_rakupay_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160836.html",
+      "title": "ローソンで「dポイント」最大999倍の抽選、合計15万人に当たる",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160836.html",
+      "date": "2026-12-01T05:00:30+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/836/sub.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160832.html",
+      "title": "LINEで「プレミアムブロック」先行無料提供へ　相手の友だちリストから自分を消せる",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160832.html",
+      "date": "2026-12-01T04:32:23+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/832/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160824.html",
+      "title": "ドコモ、「じゃらんnet」で最大65％のポイント追加還元　12月1日から",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160824.html",
+      "date": "2026-12-01T04:28:18+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/824/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160816.html",
+      "title": "アップル、2026年の人気ポッドキャスト番組を公開　ハイライトの共有機能も",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160816.html",
+      "date": "2026-12-01T04:17:09+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/816/00.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160814.html",
+      "title": "「AirPods 4」が6000円オフなど、楽天市場で「楽天スーパーSALE値引き」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160814.html",
+      "date": "2026-12-01T04:13:15+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/814/01.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160811.html",
+      "title": "au PAY、アプリストアのキャリア決済で1000万ポイント山分け",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160811.html",
+      "date": "2026-12-01T03:50:05+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "au/KDDI",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/811/00.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news061.html",
+      "title": "Appleが世界各地の報道機関と提携　「Siri AI」の回答へニュースコンテンツを提供",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news061.html",
+      "date": "2026-12-01T03:46:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/l_asa_SiriAI_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160795.html",
+      "title": "楽天ペイ、「冬のおトクが盛りだくさん祭」を開始 全額還元や1万ポイント",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160795.html",
+      "date": "2026-12-01T03:38:14+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/795/cont400.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159538.html",
+      "title": "三井住友銀行、Oliveなど対象に6カ月定期が利息＋Vポイントで年1.5％相当に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159538.html",
+      "date": "2026-12-01T03:38:09+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/538/00.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160766.html",
+      "title": "Apple Musicの「Replay ’26」公開、全期間の再生履歴もチェックできる",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160766.html",
+      "date": "2026-12-01T03:38:05+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/766/00.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160789.html",
+      "title": "アップル「Siri AI」で最新ニュース回答へ、海外の報道機関と提携",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160789.html",
+      "date": "2026-12-01T03:38:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/789/siri.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160780.html",
+      "title": "「Netflix」が最大2カ月実質無料、ソフトバンク・ワイモバイルでも割引",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160780.html",
+      "date": "2026-12-01T03:22:03+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ソフトバンク",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/780/000.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160767.html",
+      "title": "ワイモバイル、Netflixが最大2カ月間890円引き　既存ユーザーも",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160767.html",
+      "date": "2026-12-01T03:08:02+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "Y!mobile",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/767/00.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160761.html",
+      "title": "楽天モバイル、「超得祭」開始――Galaxyクーポンやホテル最大36％オフ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160761.html",
+      "date": "2026-12-01T03:07:04+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/761/sub.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160769.html",
+      "title": "楽天ペイ、残高チャージで毎日50人に全額還元",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160769.html",
+      "date": "2026-12-01T03:02:02+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/769/cont301.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160751.html",
+      "title": "楽天ペイ、茨城県稲敷市で最大20％還元　27日まで",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160751.html",
+      "date": "2026-12-01T03:00:26+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/751/rpay.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news059.html",
+      "title": "IIJmioで「スマホ大特価セール」開催　「nubia S2 Lite」が1980円、「OPPO A5 5G」が2990円など",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news059.html",
+      "date": "2026-12-01T02:39:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/l_asa_IIJ_01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news058.html",
+      "title": "ドコモが12月1日（きょう）から値上げ　 ahamoは3段階制に移行、既存プランも改定",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news058.html",
+      "date": "2026-12-01T02:24:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "price",
+      "catLabel": "料金プラン",
+      "carrier": "ドコモ",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/cover_news058.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news054.html",
+      "title": "d払い、dポイントのキャンペーンまとめ【12月1日最新版】　最大5万～10万ポイント還元のチャンスあり",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news054.html",
+      "date": "2026-12-01T01:40:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/cover_news054.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/01/news046.html",
+      "title": "ワイヤレスイヤフォン「AirPods Pro 3」がAmazonで21％オフ、3万3800円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news046.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/01/l_asa_amazon_01.jpg"
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc55c/index.html",
+      "title": "「Galaxy Z Fold4 SC-55C」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc55c/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc54c/index.html",
+      "title": "「Galaxy Z Flip4 SC-54C」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc54c/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc51f/index.html",
+      "title": "「Galaxy S25 SC-51F」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc51f/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc52e/index.html",
+      "title": "「Galaxy S24 Ultra SC-52E」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc52e/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc52f/index.html",
+      "title": "「Galaxy S25 Ultra SC-52F」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc52f/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc51g/index.html",
+      "title": "「Samsung Galaxy S26 SC-51G」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc51g/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc51e/index.html",
+      "title": "「Galaxy S24 SC-51E」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc51e/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc52g/index.html",
+      "title": "「Samsung Galaxy S26+ SC-52G」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc52g/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc53g/index.html",
+      "title": "「Samsung Galaxy S26 Ultra SC-53G」のソフトウェアアップデート情報のお知らせ",
+      "link": "https://www.docomo.ne.jp/support/product_update/sc53g/index.html",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "docomo-https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article239/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article239",
+      "title": "あなたとドコモ 新着記事：サッカーも学びも体験！地域と未来をつなぐ一日",
+      "link": "https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article239/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article239",
+      "date": "2026-12-01T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "rakuten-https://corp.mobile.rakuten.co.jp/news/press/2026/1201_02/?l-id=corp_news_press_20261201_02",
+      "title": "楽天モバイル、「2026年 オリコン顧客満足度®調査 『携帯キャリア』ランキング」で4年連続総合1位を受賞",
+      "link": "https://corp.mobile.rakuten.co.jp/news/press/2026/1201_02/?l-id=corp_news_press_20261201_02",
+      "date": "2026-11-30T15:00:00+00:00",
+      "sourceKey": "rakuten",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": null
+    },
+    {
+      "id": "rakuten-https://corp.mobile.rakuten.co.jp/news/press/2026/1201_01/?l-id=corp_news_press_20261201_01",
+      "title": "楽天モバイル、海外ローミングの高速データ通信容量を毎月2GBから5倍に増量し、10GBまで無料となる「Rakuten Mobile ボーダレスプログラム」として提供開始",
+      "link": "https://corp.mobile.rakuten.co.jp/news/press/2026/1201_01/?l-id=corp_news_press_20261201_01",
+      "date": "2026-11-30T15:00:00+00:00",
+      "sourceKey": "rakuten",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": null
+    },
+    {
+      "id": "ymobile-https://www.ymobile.jp/info/press/2026/26120101.html",
+      "title": "Netflixセット満喫キャンペーン（2026冬）",
+      "link": "https://www.ymobile.jp/info/press/2026/26120101.html",
+      "date": "2026-11-30T15:00:00+00:00",
+      "sourceKey": "ymobile",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "Y!mobile",
+      "image": null
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news081.html",
@@ -113,17 +641,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/cover_news078.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160603.html",
-      "title": "Google Play、個人開発者の住所・電話番号も公開へ　EU法対応で",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160603.html",
-      "date": "2026-11-30T10:04:04+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news077.html",
       "title": "ソフトバンク、フラグシップスマホ「motorola signature」を2年間7万1760円に【スマホお得情報】",
       "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news077.html",
@@ -133,28 +650,6 @@
       "catLabel": "その他",
       "carrier": "ソフトバンク",
       "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_asa_sumaotoku_01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160576.html",
-      "title": "ドコモ経由のNetflix契約でポイント還元、合計最大1780ポイントもらえる",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160576.html",
-      "date": "2026-11-30T09:29:07+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/576/01.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160579.html",
-      "title": "au PAY、茨城県稲敷市・栃木県鹿沼市で最大20％還元　12月～",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160579.html",
-      "date": "2026-11-30T09:28:22+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "au/KDDI",
-      "image": null
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news075.html",
@@ -168,17 +663,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_asa_aeonmobile_01.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160551.html",
-      "title": "PayPay、2027年1月以降の自治体キャンペーンを発表　茨城県石岡市で10％還元",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160551.html",
-      "date": "2026-11-30T08:01:36+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": null
-    },
-    {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news072.html",
       "title": "「裏が黒いきっぷ」はあと数年で見納め？　JRグループがきっぷを「磁気」から「二次元コード」に置き換えへ",
       "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news072.html",
@@ -190,204 +674,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/cover_news072.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news071.html",
-      "title": "auが「つながる大感謝祭」開催　月額料金を1年間割引、iPhone Duoに機種変更で2万7500円割引など",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news071.html",
-      "date": "2026-11-30T06:59:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_asa_KDDItunagaru_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news069.html",
-      "title": "オプテージ、050通話アプリ「LaLa Call」を2027年11月30日に終了　部材費や人件費の高騰で",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news069.html",
-      "date": "2026-11-30T06:27:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/cover_news069.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news068.html",
-      "title": "「OPPO Reno16 5G」がセールで1万3021円引きに　6700mAhバッテリーや光学3.5倍カメラ搭載",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news068.html",
-      "date": "2026-11-30T05:55:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_amazon_ayxf7pbn145300-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news067.html",
-      "title": "ミッドレンジ「motorola edge 60 pro（12GB＋256GB）」が29％オフの5万6520円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news067.html",
-      "date": "2026-11-30T05:47:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_amazon_k8m3p9x2142700-01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160423.html",
-      "title": "スマートリング「EVERING」が最大40％オフ、ブラックフライデーセールで",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160423.html",
-      "date": "2026-11-30T05:29:30+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/423/01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news063.html",
-      "title": "au／UQ mobileがNetflixプランを値上げへ、セットプランも改定　2027年6月1日から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news063.html",
-      "date": "2026-11-30T04:29:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_asa_KDDI_01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160418.html",
-      "title": "auとUQモバイルがNetflix／Apple Musicを27年6月値上げ 月99円～　ベーシック終了も",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160418.html",
-      "date": "2026-11-30T04:11:14+00:00",
-      "sourceKey": "ktai",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/418/auuq.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160409.html",
-      "title": "「Google Play 大感謝祭」でGalaxy Z Fold8 Ultraなどが当たる、12月7日から",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160409.html",
-      "date": "2026-11-30T03:45:37+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/409/02.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160416.html",
-      "title": "Shokzの骨伝導イヤホンが「ブラックフライデーセール」で最大31％割引",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160416.html",
-      "date": "2026-11-30T03:44:13+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/416/cont0.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160365.html",
-      "title": "UQ WiMAX、Netflix付き料金プランを月額198円値上げ　2027年6月から",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160365.html",
-      "date": "2026-11-30T03:42:04+00:00",
-      "sourceKey": "ktai",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/365/uqw.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160403.html",
-      "title": "「マイナアプリ」に複数の脆弱性、最新版へのアップデートを",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160403.html",
-      "date": "2026-11-30T03:29:28+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/403/my.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160381.html",
-      "title": "「iD」100円以上決済で全額キャッシュバック抽選、12月1日～",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160381.html",
-      "date": "2026-11-30T03:26:15+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160374.html",
-      "title": "KDDIがauとUQで「つながる大感謝祭」を12月1日に開始――月1650円やNetflix最大5カ月無料など",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160374.html",
-      "date": "2026-11-30T03:14:35+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/374/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160372.html",
-      "title": "ビックカメラのシステムに不正アクセス、個人配送情報や法人担当者情報に漏えいのおそれ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160372.html",
-      "date": "2026-11-30T03:03:11+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news059.html",
-      "title": "楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news059.html",
-      "date": "2026-11-30T03:02:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "楽天モバイル",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/cover_news059.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news056.html",
-      "title": "CIO、小型モバイルバッテリーや充電器が最大47％オフ：Amazonブラックフライデー",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news056.html",
-      "date": "2026-11-30T02:23:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_asa_CIO_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news052.html",
-      "title": "6.7型の大画面「iPhone 16 Plus」がセール　256GBは14％オフの13万6900円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news052.html",
-      "date": "2026-11-30T01:39:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_amazon_xxtbmqr4103800-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news051.html",
-      "title": "「iPhone 17 Pro Max」がAmazonでセールに　512GBは8％オフの22万8900円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news051.html",
-      "date": "2026-11-30T01:31:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_amazon_k9m4p2x7102900-01.jpg"
-    },
-    {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1254_4838.html",
       "title": "au、つながる体感No.1国内5連覇記念「つながる大感謝祭」を12月1日から開催",
       "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1254_4838.html",
@@ -397,28 +683,6 @@
       "catLabel": "その他",
       "carrier": "au/KDDI",
       "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news010.html",
-      "title": "【3COINS】550円の「シリコンマグネットガジェットホルダー3個セット」　マグネット吸着ですっきり整理",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news010.html",
-      "date": "2026-11-30T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/l_asa_100item_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2611/30/news046.html",
-      "title": "寝る前のスマホは「ブルーライト」が悪い？　最新研究が示す意外な事実、本当に必要な対策とは",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news046.html",
-      "date": "2026-11-30T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2611/30/cover_news046.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc54g/index.html",
@@ -476,28 +740,6 @@
       "image": null
     },
     {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc55f/index.html",
-      "title": "「Samsung Galaxy Z Flip7 SC-55F」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/sc55f/index.html",
-      "date": "2026-11-30T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc54f/index.html",
-      "title": "「Samsung Galaxy A36 5G SC-54F」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/sc54f/index.html",
-      "date": "2026-11-30T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1238_4822.html",
       "title": "各種エンタメコンテンツがセットになった料金プランの改定について",
       "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1238_4822.html",
@@ -507,61 +749,6 @@
       "catLabel": "料金プラン",
       "carrier": "au/KDDI",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160121.html",
-      "title": "au損保、「GRAND CYCLE TOKYO 2026」に出展　自転車の青切符がテーマのクイズやアプリ「輪トレ」連携企画を実施",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160121.html",
-      "date": "2026-11-29T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160083.html",
-      "title": "個人情報漏えい時代に手書きの「パスワードブック」を見直してみた",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160083.html",
-      "date": "2026-11-29T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/083/1.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/china/2160079.html",
-      "title": "ファーウェイがフラッグシップモデルを一新、冷却性能アップのゲーミングモデルも複数登場",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/china/2160079.html",
-      "date": "2026-11-29T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/079/wt261102.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
-      "title": "「iPad mini（A20 Pro）」を買ったッ!!!　薄さ・軽さ・有機ELがサイコー♪",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2159280.html",
-      "date": "2026-11-29T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/280/stptncs2026-11-30_thumbnail.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2158724.html",
-      "title": "「クラシル」アプリの対応でSiri AIが調理アシスタントに進化",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2158724.html",
-      "date": "2026-11-29T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2158/724/00.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261130_01/",
@@ -586,61 +773,6 @@
       "image": null
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
-      "title": "Google「Gemini Notebook」のフラッシュカード機能が強化、画像挿入や復習通知に対応",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160149.html",
-      "date": "2026-11-29T00:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/149/gemini.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
-      "title": "ahamo、11月30日に臨時メンテナンス　新規契約や一部スマホの購入を一時停止",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160161.html",
-      "date": "2026-11-28T23:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "trouble",
-      "catLabel": "障害・不具合",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/161/ahamo.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2159288.html",
-      "title": "Google「Gemini Canvas」、Webアプリやクイズを作成できる4つの活用法を紹介",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2159288.html",
-      "date": "2026-11-28T22:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2159/288/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2158809.html",
-      "title": "ドコモの「推し活」応援金が総額2.3億円突破、日常のdポイント利用実態も公表",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2158809.html",
-      "date": "2026-11-28T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2158/809/dpoint.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2160011.html",
-      "title": "モンストやウマ娘のWebストアでの支払いに「d払い」を使うと抽選でdポイントをプレゼント",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160011.html",
-      "date": "2026-11-27T23:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2160/011/main.jpeg"
-    },
-    {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1261_4845.html",
       "title": "TBS×ユニバーサル ミュージック×KDDI 新人アーティスト発掘プロジェクト「SCAN」始動",
       "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1261_4845.html",
@@ -649,28 +781,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "au/KDDI",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article238/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article238",
-      "title": "あなたとドコモ 新着記事：未来のくらしを自由に描こう！小学校で「ドコモ未来ミュージアム」出張授業を開催",
-      "link": "https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article238/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article238",
-      "date": "2026-11-27T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/product/xrealaura/index.html",
-      "title": "「XREAL AURA」11月27日発売",
-      "link": "https://www.docomo.ne.jp/product/xrealaura/index.html",
-      "date": "2026-11-27T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
       "image": null
     },
     {
@@ -693,50 +803,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "au/KDDI",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/m51g/index.html",
-      "title": "「moto g37 M-51G」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/m51g/index.html",
-      "date": "2026-11-26T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/hr03/index.html",
-      "title": "「home 5G HR03」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/hr03/index.html",
-      "date": "2026-11-26T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/sh53g/index.html",
-      "title": "「AQUOS sense11 SH-53G」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/sh53g/index.html",
-      "date": "2026-11-26T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/product/f53g/index.html",
-      "title": "「らくらくスマートフォン F-53G」事前予約開始！",
-      "link": "https://www.docomo.ne.jp/product/f53g/index.html",
-      "date": "2026-11-26T00:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
       "image": null
     },
     {
@@ -770,28 +836,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "楽天モバイル",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/f52g/index.html",
-      "title": "「arrows We3 F-52G」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/f52g/index.html",
-      "date": "2026-11-25T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/f53e/index.html",
-      "title": "「らくらくスマートフォン F-53E」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/f53e/index.html",
-      "date": "2026-11-25T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ドコモ",
       "image": null
     },
     {
@@ -1081,17 +1125,6 @@
       "image": null
     },
     {
-      "id": "rakuten-https://corp.mobile.rakuten.co.jp/news/press/2026/1109_01/?l-id=corp_news_press_20261109_01",
-      "title": "楽天と米AST 、日本における衛星ダイレクト通信構築に向けた新会社「Rakuten AST」を設立",
-      "link": "https://corp.mobile.rakuten.co.jp/news/press/2026/1109_01/?l-id=corp_news_press_20261109_01",
-      "date": "2026-11-08T15:00:00+00:00",
-      "sourceKey": "rakuten",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "楽天モバイル",
-      "image": null
-    },
-    {
       "id": "ymobile-https://www.softbank.jp/mobile/info/personal/news/internationalfailure/20261109_01/",
       "title": "ニジェールでのデータ通信利用に関するご案内",
       "link": "https://www.softbank.jp/mobile/info/personal/news/internationalfailure/20261109_01/",
@@ -1144,17 +1177,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "ソフトバンク",
-      "image": null
-    },
-    {
-      "id": "rakuten-https://corp.mobile.rakuten.co.jp/news/press/2026/1030_02/?l-id=corp_news_press_20261030_02",
-      "title": "楽天モバイルとファミリーマート、「ファミマまるごとメディア」を活用し、 ファミリーマート店舗駐車場に「楽天モバイル キャラバンカー」を出店",
-      "link": "https://corp.mobile.rakuten.co.jp/news/press/2026/1030_02/?l-id=corp_news_press_20261030_02",
-      "date": "2026-10-29T15:00:00+00:00",
-      "sourceKey": "rakuten",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "楽天モバイル",
       "image": null
     },
     {
@@ -1418,17 +1440,6 @@
       "sourceKey": "ymobile",
       "catKey": "campaign",
       "catLabel": "キャンペーン",
-      "carrier": "ソフトバンク",
-      "image": null
-    },
-    {
-      "id": "ymobile-https://www.ymobile.jp/info/press/2026/26091601.html",
-      "title": "SoftBank・Y!mobile・LINEMOでの「Apple TV」および「Apple Arcade」サービス提供終了のご案内",
-      "link": "https://www.ymobile.jp/info/press/2026/26091601.html",
-      "date": "2026-09-15T15:00:00+00:00",
-      "sourceKey": "ymobile",
-      "catKey": "mvno",
-      "catLabel": "MVNO・格安SIM",
       "carrier": "ソフトバンク",
       "image": null
     },
