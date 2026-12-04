@@ -1,7 +1,304 @@
 {
-  "generated_at": "2026-12-04T09:34:08.488460+00:00",
+  "generated_at": "2026-12-04T20:36:42.594744+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news143.html",
+      "title": "ケーブルを忘れがちな人に適した半固体電池採用の「バッファロー モバイルバッテリー BMPBSA1万WHX」がセールで22％オフの4690円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news143.html",
+      "date": "2026-12-04T14:57:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news143.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news142.html",
+      "title": "騒音を抑えて迫力の重低音に浸りたい人に適した「オーディオテクニカ ATH-CKS30TW+」がセールで28％オフの1万円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news142.html",
+      "date": "2026-12-04T14:54:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news142.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news141.html",
+      "title": "周囲の音を聞きながらランニングやトレーニングをしたい人に適した「Bose Sport Open Earbuds」がセールで24％オフの2万2700円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news141.html",
+      "date": "2026-12-04T14:51:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news141.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news140.html",
+      "title": "厚さ14mmで1万mAhのMagSafe対応半固体電池モバイルバッテリー「TORRAS MiniMag Pro」がセールで21％オフの9503円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news140.html",
+      "date": "2026-12-04T14:47:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news140.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news139.html",
+      "title": "勉強や作業中に周囲の雑音を抑えたい人に適したノイキャンイヤフォン「Bose QuietComfort Earbuds LE」がセールで30％オフの1万8480円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news139.html",
+      "date": "2026-12-04T14:43:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news139.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news138.html",
+      "title": "CDの楽曲をスマホへ直接取り込めるCDレコーダー「バッファロー ラクレコ+ RR-C1-WH/N」がセールで15％オフの8390円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news138.html",
+      "date": "2026-12-04T14:32:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news138.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news137.html",
+      "title": "ゼンハイザーの有線ヘッドフォン「HD 560S」がセールで50％オフの1万4909円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news137.html",
+      "date": "2026-12-04T14:29:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news137.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news136.html",
+      "title": "最大約30時間再生できる完全ワイヤレスイヤフォン「Marshall Motif II A.N.C.」がセールで16％オフの2万4980円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news136.html",
+      "date": "2026-12-04T14:22:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news136.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news135.html",
+      "title": "本格的な有線イヤフォンで音楽に浸りたい人に適した「ゼンハイザー IE 300」がセールで52％オフの1万9600円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news135.html",
+      "date": "2026-12-04T14:15:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news135.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news134.html",
+      "title": "DAC内蔵でハイレゾ再生に対応したUSB Type-C有線イヤフォン「オーディオテクニカ ATH-CKD7NC」がセールで19％オフの7800円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news134.html",
+      "date": "2026-12-04T14:09:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news134.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news133.html",
+      "title": "IP67防じん防水の大型Bluetoothスピーカー「Bose SoundLink Max」がセールで31％オフの3万9282円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news133.html",
+      "date": "2026-12-04T14:04:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news133.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news132.html",
+      "title": "スタンドにもなるリング付きの半固体モバイルバッテリー「CIO SMARTCOBY Ex05 Wireless2.2 Pro CABLE」がセールで17％オフの7480円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news132.html",
+      "date": "2026-12-04T13:57:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news132.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news131.html",
+      "title": "IP68の防じん防水に対応したスポーツ向け完全ワイヤレスイヤフォン「Anker Soundcore Sport X20」がセールで20％オフの7990円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news131.html",
+      "date": "2026-12-04T13:51:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news131.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news130.html",
+      "title": "最大約60時間再生できるワイヤレスヘッドフォン「Anker Soundcore Q20i」がセールで36％オフの4490円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news130.html",
+      "date": "2026-12-04T13:44:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news130.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news129.html",
+      "title": "出張や海外旅行の充電器をまとめたい人に適した1台7役の「Philips コンセント一体型モバイルバッテリー（1万5000mAh）」がセールで12％オフの8791円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news129.html",
+      "date": "2026-12-04T13:34:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news129.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news128.html",
+      "title": "半固体電池を採用した1万mAhモバイルバッテリー「エレコム EC-C61MN」がセールで21％オフの4940円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news128.html",
+      "date": "2026-12-04T13:29:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news128.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news127.html",
+      "title": "会議の議事録作りや商談メモの手間を減らしたい人に適した「Anker Soundcore Work（64GB）」がセールで35％オフの1万7490円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news127.html",
+      "date": "2026-12-04T13:22:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news127.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news126.html",
+      "title": "アウトドアや水回りでも音楽を楽しみたい人に適した防水スピーカー「Marshall Emberton III」がセールで15％オフの2万4490円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news126.html",
+      "date": "2026-12-04T13:16:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news126.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news125.html",
+      "title": "MagSafe対応のスマホスタンド兼カードケース「MOFT 8-in-1多機能スタンド」がセールで30％オフの4746円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news125.html",
+      "date": "2026-12-04T13:08:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news125.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news124.html",
+      "title": "USB Type-C端子一体型のモバイルバッテリー「Anker Nano Power Bank（22.5W, Built-In USB-C Connector）」がセールで30％オフの2790円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news124.html",
+      "date": "2026-12-04T13:03:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news124.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news123.html",
+      "title": "Amazon.co.jp限定のカナル型有線イヤフォン「ゼンハイザー IE 200」がセールで46％オフの9700円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news123.html",
+      "date": "2026-12-04T12:57:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news123.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news122.html",
+      "title": "最大約60時間再生のワイヤレスヘッドフォン「ゼンハイザー MOMENTUM 4 Wireless」がセールで47％オフの2万7700円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news122.html",
+      "date": "2026-12-04T12:52:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news122.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news121.html",
+      "title": "独自AIチップでノイズキャンセリングを強化したワイヤレスイヤフォン「Anker Soundcore Liberty 5 Pro」がセールで20％オフの2万1490円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news121.html",
+      "date": "2026-12-04T12:48:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news121.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news120.html",
+      "title": "浴室やキッチンでも音楽を楽しみたい人に適した防水スピーカー「Anker SoundCore 2」がセールで35％オフの3890円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news120.html",
+      "date": "2026-12-04T12:44:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news120.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news119.html",
+      "title": "4キャリアの回線に対応する高耐久スマホ「arrows Alpha2（8GB／256GB）」がセールで21％オフの7万5250円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news119.html",
+      "date": "2026-12-04T12:39:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news119.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news118.html",
+      "title": "モンスターボールモチーフとピカチュウモチーフのケーブルバンド2個が付属する「Anker タイプCケーブル（1.8m）ピカチュウモデル」がセールで23％オフの1690円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news118.html",
+      "date": "2026-12-04T12:21:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news118.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news117.html",
+      "title": "周囲の音を聞きながら音楽を楽しみたい人に向くイヤーカフ型イヤフォン「Anker Soundcore AeroClip」がセールで36％オフの1万1490円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news117.html",
+      "date": "2026-12-04T12:11:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news117.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
       "title": "Apple Payで一部の「dカード」利用できない障害、12月4日",
@@ -25,17 +322,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/042/main.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news088.html",
-      "title": "ソフトバンクの「AQUOS R11」、MNPや端末返却で2年間8万3760円【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news088.html",
-      "date": "2026-12-04T06:43:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ソフトバンク",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_asa_sumaotoku_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162048.html",
       "title": "povo、月1GBあたり520円の1年間トッピングを発売　12GBで6240円",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2162048.html",
@@ -45,17 +331,6 @@
       "catLabel": "MVNO・格安SIM",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/048/01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news087.html",
-      "title": "Google Pixelに12月の月例アップデート　カメラや無線充電の不具合を修正",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news087.html",
-      "date": "2026-12-04T06:18:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "trouble",
-      "catLabel": "障害・不具合",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news087.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161994.html",
@@ -89,28 +364,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/992/google.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news079.html",
-      "title": "最大30日間駆動、フラッシュライト搭載のGPSウォッチ「COROS VERTIX 4」発売　約13万円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news079.html",
-      "date": "2026-12-04T04:13:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_asa_COROS_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news069.html",
-      "title": "「LINEカレンダー」が写真／スクショから予定候補を自動抽出　登録忘れや入力をAIがサポート",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news069.html",
-      "date": "2026-12-04T04:07:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_asa_LINEyahoo_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161918.html",
@@ -157,17 +410,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/940/maincio.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news075.html",
-      "title": "カブアンドは「大株主への集金システム」なのか？　前澤友作氏が“消費者兼株主”の経済合理性を説明",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news075.html",
-      "date": "2026-12-04T03:06:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news075.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161921.html",
       "title": "山手線6駅のモバイルSuica利用で「LUUP」初回無料クーポンを配布、「JRE WALLET」連携で",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2161921.html",
@@ -179,17 +421,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/921/cont0.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news073.html",
-      "title": "ATOK公式が最新の「郵便番号辞書 for ATOK」を公開　郵便番号と町名からスムーズに住所入力",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news073.html",
-      "date": "2026-12-04T02:43:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_rk1640414_ATOK-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161901.html",
       "title": "PayPay、「送る」と「アカウント」のアイコン位置を変更",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2161901.html",
@@ -199,50 +430,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/901/01.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news057.html",
-      "title": "心電図測定やゴルフ機能も搭載　「HUAWEI WATCH FIT 5 Pro」が22％オフの3万430円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news057.html",
-      "date": "2026-12-04T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_asa_amazon_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news028.html",
-      "title": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年12月版】～PayPay、d払い、au PAY、楽天ペイ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news028.html",
-      "date": "2026-12-04T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news028.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news065.html",
-      "title": "楽天ペイと楽天ポイントのキャンペーンまとめ【12月4日最新版】　1万ポイント以上の還元チャンスが多数",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news065.html",
-      "date": "2026-12-04T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "楽天モバイル",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news065.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/03/news082.html",
-      "title": "cheero、ケースにカラビナ搭載のイヤーカフ型ワイヤレスイヤフォン発売　200台限定で3480円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news082.html",
-      "date": "2026-12-03T23:30:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/03/l_asa_cheero_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161785.html",
