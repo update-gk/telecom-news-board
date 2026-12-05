@@ -26,6 +26,8 @@ jobs:
         run: pip install -r scripts/requirements.txt
 
       - name: Fetch news
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python scripts/fetch_news.py
 
       - name: Commit and push if changed

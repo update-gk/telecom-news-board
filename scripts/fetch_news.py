@@ -12,6 +12,7 @@ data/news.json に書き出す。GitHub Actionsから定期実行されること
 """
 
 import json
+import os
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
@@ -384,6 +385,103 @@ def enrich_images(articles: list[dict]) -> None:
     print(f"見出し画像: {got}/{len(to_fetch)} 件取得(前回再利用 {len(previous)} 件)")
 
 
+# ------------------------------------------------------------------ スマホ通知(ntfy)
+
+# 通知するカテゴリ(ここから外すと、そのカテゴリは通知されない)
+NOTIFY_CATEGORIES = {"trouble", "price", "campaign", "device", "mvno"}
+# 発表日がこれより古い記事は通知しない(情報源を追加した直後などの通知殺到を防ぐ)
+NOTIFY_MAX_AGE = timedelta(days=3)
+# 障害以外の新着がこの件数を超えたら、1通にまとめて通知する
+NOTIFY_MAX_INDIVIDUAL = 5
+NTFY_SERVER = "https://ntfy.sh"
+
+
+def load_previous_articles() -> list[dict]:
+    try:
+        data = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+        return data.get("articles", []) or []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
+
+
+def find_new_articles(previous: list[dict], current: list[dict]) -> list[dict]:
+    """前回の news.json に無かった記事のうち、通知対象のものを返す。
+
+    前回1件も記事が無かった情報源(新規追加した情報源・初回実行)は、
+    すべてが「新着」に見えて通知が殺到するため対象外にする。
+    """
+    prev_ids = {a["id"] for a in previous}
+    prev_sources = {a["sourceKey"] for a in previous}
+    now = datetime.now(timezone.utc)
+    result = []
+    for a in current:
+        if a["id"] in prev_ids or a["sourceKey"] not in prev_sources:
+            continue
+        if a["catKey"] not in NOTIFY_CATEGORIES:
+            continue
+        if now - datetime.fromisoformat(a["date"]) > NOTIFY_MAX_AGE:
+            continue
+        result.append(a)
+    return result
+
+
+def send_ntfy(topic: str, title: str, message: str, click: str | None = None,
+              priority: int = 3, tags: list[str] | None = None) -> None:
+    # 日本語がHTTPヘッダーで文字化けしないよう、JSON形式で送る
+    payload = {"topic": topic, "title": title, "message": message, "priority": priority}
+    if click:
+        payload["click"] = click
+    if tags:
+        payload["tags"] = tags
+    res = requests.post(NTFY_SERVER, json=payload, headers={"User-Agent": USER_AGENT}, timeout=HTTP_TIMEOUT)
+    res.raise_for_status()
+
+
+def notify_new_articles(new_articles: list[dict], sender=send_ntfy) -> int:
+    """新着記事をスマホ(ntfy)に通知する。送信した通知の通数を返す。"""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not new_articles:
+        return 0
+    if not topic:
+        print(f"新着 {len(new_articles)} 件あり。NTFY_TOPIC が未設定のため通知はスキップしました。")
+        return 0
+
+    repo = os.environ.get("GITHUB_REPOSITORY", "")  # 例: update-gk/telecom-news-board
+    page_url = os.environ.get("NEWS_PAGE_URL", "")
+    if not page_url and "/" in repo:
+        owner, name = repo.split("/", 1)
+        page_url = f"https://{owner}.github.io/{name}/telecom-news-board.html"
+
+    source_names = {k: v["name"] for k, v in {**RSS_SOURCES, **SCRAPER_SOURCES}.items()}
+    ordered = sorted(new_articles, key=lambda a: a["date"])  # 古い順に送る
+    troubles = [a for a in ordered if a["catKey"] == "trouble"]
+    others = [a for a in ordered if a["catKey"] != "trouble"]
+    sent = 0
+
+    def one(a: dict, priority: int, tags: list[str]):
+        label = a.get("carrier") or source_names.get(a["sourceKey"], a["sourceKey"])
+        sender(topic, f"【{label}】{a['catLabel']}", a["title"], a["link"], priority, tags)
+
+    try:
+        for a in troubles:
+            one(a, 4, ["warning"])
+            sent += 1
+        if len(others) <= NOTIFY_MAX_INDIVIDUAL:
+            for a in others:
+                one(a, 3, ["mobile_phone"])
+                sent += 1
+        elif others:
+            lines = [f"・{a['title']}" for a in others[-8:]]
+            if len(others) > 8:
+                lines.append(f"…ほか {len(others) - 8} 件")
+            sender(topic, f"通信業界レーダー: 新着 {len(others)} 件", "\n".join(lines),
+                   page_url or None, 3, ["mobile_phone"])
+            sent += 1
+    except Exception as exc:  # noqa: BLE001 - 通知の失敗でデータ更新は止めない
+        print(f"ntfy通知の送信に失敗しました: {exc}")
+    return sent
+
+
 # -------------------------------------------------------------------------- main
 
 
@@ -405,25 +503,33 @@ def _dedupe_and_trim(articles: list[dict]) -> list[dict]:
 
 
 def main():
+    previous = load_previous_articles()
     all_articles: list[dict] = []
     errors: list[str] = []
+    failed_sources: set[str] = set()
 
     for source_key, config in RSS_SOURCES.items():
         try:
             all_articles.extend(fetch_rss(source_key, config))
         except Exception as exc:  # noqa: BLE001 - 取得失敗はログに残して継続
             errors.append(f"{config['name']} (RSS): {exc}")
+            failed_sources.add(source_key)
 
     for source_key, config in SCRAPER_SOURCES.items():
         try:
             fetched = config["fetch"]()
             if not fetched:
                 errors.append(f"{config['name']} (scrape): 0件。ページ構造が変わった可能性")
+                failed_sources.add(source_key)
             all_articles.extend(fetched)
         except Exception as exc:  # noqa: BLE001 - 同上
             errors.append(f"{config['name']} (scrape): {exc}")
+            failed_sources.add(source_key)
 
+    # 取得に失敗した情報源は前回の記事を引き継ぐ(消えて、次回成功時に「新着」扱いになるのを防ぐ)
+    all_articles.extend(a for a in previous if a["sourceKey"] in failed_sources)
     all_articles = _dedupe_and_trim(all_articles)
+    new_articles = find_new_articles(previous, all_articles)
     enrich_images(all_articles)
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -441,6 +547,8 @@ def main():
     )
 
     print(f"{len(all_articles)} 件の記事を {OUTPUT_PATH} に書き出しました。")
+    sent = notify_new_articles(new_articles)
+    print(f"通知対象の新着: {len(new_articles)} 件 / 送信した通知: {sent} 通")
     if errors:
         print("取得に問題があった情報源:")
         for e in errors:
