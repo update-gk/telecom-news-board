@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-06T02:12:01.206180+00:00",
+  "generated_at": "2026-12-06T11:38:57.387751+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/06/news010.html",
+      "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法　狙い目は実質24円と型落ちモデル？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/06/news010.html",
+      "date": "2026-12-06T05:09:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/06/cover_news010.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/06/news008.html",
+      "title": "モトローラが月額980円のコンシェルジュサービスを開始――なんでもスマホでできる時代にコンシェルジュは必要なのか",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/06/news008.html",
+      "date": "2026-12-06T04:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "price",
+      "catLabel": "料金プラン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mobile.gif"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161963.html",
+      "title": "「d払い」でUSJの貸切ナイトに500組1000人を招待、1000円以上の決済で抽選",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161963.html",
+      "date": "2026-12-06T03:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/963/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/06/news007.html",
+      "title": "「Android 18」最初のβ版登場　HEIC写真をJPEGに変換して共有できる機能など",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/06/news007.html",
+      "date": "2026-12-06T02:57:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/06/cover_news007.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161654.html",
       "title": "TikTokの「ペアレンタルコントロール」が刷新、教師向けガイドの公開も",
@@ -224,7 +268,7 @@
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html",
-      "title": "開くか閉じるか、それとも――「iPhone Duo」のカメラはどう撮るのがベスト？",
+      "title": "「iPhone Duo」のカメラは“半開き”と“自撮り”が真骨頂！　折りたたみ構造を生かす多彩な撮影スタイルを試した",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/05/news018.html",
       "date": "2026-12-05T02:00:00+00:00",
       "sourceKey": "itmedia",
@@ -298,50 +342,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news141.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news140.html",
-      "title": "厚さ14mmで1万mAhのMagSafe対応半固体電池モバイルバッテリー「TORRAS MiniMag Pro」がセールで21％オフの9503円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news140.html",
-      "date": "2026-12-04T14:47:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news140.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news139.html",
-      "title": "勉強や作業中に周囲の雑音を抑えたい人に適したノイキャンイヤフォン「Bose QuietComfort Earbuds LE」がセールで30％オフの1万8480円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news139.html",
-      "date": "2026-12-04T14:43:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news139.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news138.html",
-      "title": "CDの楽曲をスマホへ直接取り込めるCDレコーダー「バッファロー ラクレコ+ RR-C1-WH/N」がセールで15％オフの8390円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news138.html",
-      "date": "2026-12-04T14:32:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news138.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news137.html",
-      "title": "ゼンハイザーの有線ヘッドフォン「HD 560S」がセールで50％オフの1万4909円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news137.html",
-      "date": "2026-12-04T14:29:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news137.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
@@ -617,17 +617,6 @@
       "catLabel": "その他",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/535/cony0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161464.html",
-      "title": "楽天モバイル、ZTE製スマホ「nubia S3」を12月10日発売、2万5990円",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161464.html",
-      "date": "2026-12-03T01:49:58+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "楽天モバイル",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/464/01.jpg"
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1267_4853.html",
