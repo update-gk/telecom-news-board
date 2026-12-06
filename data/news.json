@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-05T20:13:14.918509+00:00",
+  "generated_at": "2026-12-06T02:12:01.206180+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161654.html",
+      "title": "TikTokの「ペアレンタルコントロール」が刷新、教師向けガイドの公開も",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161654.html",
+      "date": "2026-12-06T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/654/001.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/06/news005.html",
+      "title": "丸型ディスプレイのスマートウォッチ「CMF Watch 3 Pro」、28％オフで1万円以下に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/06/news005.html",
+      "date": "2026-12-06T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/06/l_asa_amazon_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161383.html",
+      "title": "「楽天24エクスプレス」1周年キャンペーン、最大30％オフクーポンを配布",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161383.html",
+      "date": "2026-12-05T22:30:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/383/02.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162109.html",
+      "title": "PayPay銀行、キャンペーンで円定期預金1年ものに税引前 年1.7%の金利",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2162109.html",
+      "date": "2026-12-05T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/109/main.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162101.html",
+      "title": "PayPayカード、海外の店舗で10％還元　年末年始の旅行が対象",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2162101.html",
+      "date": "2026-12-05T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/101/01.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/05/news040.html",
       "title": "カブアンド株主は退会できない――表記巡り炎上　「誤解を招く表記となっておりました」と運営元",
@@ -287,50 +342,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news137.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news136.html",
-      "title": "最大約30時間再生できる完全ワイヤレスイヤフォン「Marshall Motif II A.N.C.」がセールで16％オフの2万4980円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news136.html",
-      "date": "2026-12-04T14:22:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news136.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news135.html",
-      "title": "本格的な有線イヤフォンで音楽に浸りたい人に適した「ゼンハイザー IE 300」がセールで52％オフの1万9600円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news135.html",
-      "date": "2026-12-04T14:15:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news135.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news134.html",
-      "title": "DAC内蔵でハイレゾ再生に対応したUSB Type-C有線イヤフォン「オーディオテクニカ ATH-CKD7NC」がセールで19％オフの7800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news134.html",
-      "date": "2026-12-04T14:09:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news134.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news133.html",
-      "title": "IP67防じん防水の大型Bluetoothスピーカー「Bose SoundLink Max」がセールで31％オフの3万9282円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news133.html",
-      "date": "2026-12-04T14:04:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news133.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
@@ -630,17 +641,6 @@
       "image": null
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/topic/special/2159712.html",
-      "title": "自分にも家族にも。新登場「nubia S3」の大画面と安心・便利な機能をチェック[Sponsored]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2159712.html",
-      "date": "2026-12-03T01:30:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1268_4854.html",
       "title": "ドローン向け通信サービスが衛星直接通信に対応",
       "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1268_4854.html",
@@ -650,17 +650,6 @@
       "catLabel": "その他",
       "carrier": "au/KDDI",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161457.html",
-      "title": "ワイモバイルからZTE製スマホ「nubia S3」を12月10日発売、3.1万円",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161457.html",
-      "date": "2026-12-03T01:28:25+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "Y!mobile",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/457/01.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/support/product_update/d51f/index.html",
@@ -705,28 +694,6 @@
       "catLabel": "その他",
       "carrier": "ドコモ",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161380.html",
-      "title": "Amazon Musicで「2026 お届け」公開、今年聴いた音楽やポッドキャストを振り返る",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161380.html",
-      "date": "2026-12-02T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/380/10.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/value/2161373.html",
-      "title": "「irumo」3GBと「ドコモmini2」はどちらがお得？　実際に変更して分かった割引の注意点とオプション節約術",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/value/2161373.html",
-      "date": "2026-12-02T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/373/1.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261203_01/",
