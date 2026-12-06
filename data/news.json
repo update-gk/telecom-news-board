@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-06T11:38:57.387751+00:00",
+  "generated_at": "2026-12-06T20:14:29.403189+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162028.html",
+      "title": "置時計レベルの巨大文字盤を備えた\"デカデジ\"腕時計",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162028.html",
+      "date": "2026-12-06T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/028/4.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2161361.html",
+      "title": "M5 Max版Mac Studioを4年ぶり新調、PhotoshopもAI高画質化も待ち時間激減!!",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2161361.html",
+      "date": "2026-12-06T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/361/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2161338.html",
+      "title": "iPhone Duoを購入して1カ月。どうしても気になった2つの「惜しい」ポイント",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2161338.html",
+      "date": "2026-12-06T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/338/000.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/06/news010.html",
       "title": "10万円前後の「Xperia 10 VIII」と「AQUOS sense11」を安く買う方法　狙い目は実質24円と型落ちモデル？",
@@ -584,39 +617,6 @@
       "catLabel": "その他",
       "carrier": "ドコモ",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/568/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161521.html",
-      "title": "楽天スーパーSALEで約500本のライブ配信、50％以上の割引クーポンも",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161521.html",
-      "date": "2026-12-03T03:29:19+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "楽天モバイル",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/521/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161522.html",
-      "title": "モトローラ、スマホ即日修理を「iCracked」店舗で開始　メーカー保証対象修理に対応",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161522.html",
-      "date": "2026-12-03T03:23:50+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2161535.html",
-      "title": "“ドローンにもStarlink”――KDDI、ドローン向け通信の「衛星直接通信」対応を来春に提供開始",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2161535.html",
-      "date": "2026-12-03T03:09:17+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2161/535/cony0.jpg"
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1267_4853.html",
