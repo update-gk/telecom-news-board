@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-06T20:14:29.403189+00:00",
+  "generated_at": "2026-12-07T02:23:22.863672+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/07/news037.html",
+      "title": "「HUAWEI WATCH D2 ウェアラブル血圧計」が31％オフの4万1817円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news037.html",
+      "date": "2026-12-07T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/07/l_asa_amazon_01.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162028.html",
       "title": "置時計レベルの巨大文字盤を備えた\"デカデジ\"腕時計",
@@ -309,72 +320,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/05/news007.html",
-      "title": "最長21日駆動のスマートウォッチ「Xiaomi Smart Band 11」がAmazonブラックフライデーで13％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/05/news007.html",
-      "date": "2026-12-05T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/05/l_asa_amazon_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news094.html",
-      "title": "「GEO クリスマスSALE 2026」12月12日に開始　中古スマホ割引セールも同時開催",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news094.html",
-      "date": "2026-12-04T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_asa_geo_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news105.html",
-      "title": "「SOPPY多機能MP3プレーヤー」発売　音楽やラジオを再生、18段階の速度調整や録音機能に対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news105.html",
-      "date": "2026-12-04T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/l_asa_LivelyLife_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news143.html",
-      "title": "ケーブルを忘れがちな人に適した半固体電池採用の「バッファロー モバイルバッテリー BMPBSA1万WHX」がセールで22％オフの4690円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news143.html",
-      "date": "2026-12-04T14:57:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news143.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news142.html",
-      "title": "騒音を抑えて迫力の重低音に浸りたい人に適した「オーディオテクニカ ATH-CKS30TW+」がセールで28％オフの1万円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news142.html",
-      "date": "2026-12-04T14:54:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news142.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/04/news141.html",
-      "title": "周囲の音を聞きながらランニングやトレーニングをしたい人に適した「Bose Sport Open Earbuds」がセールで24％オフの2万2700円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news141.html",
-      "date": "2026-12-04T14:51:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/04/cover_news141.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162067.html",
