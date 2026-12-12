@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-11T23:09:27.931189+00:00",
+  "generated_at": "2026-12-12T14:26:39.880838+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/12/news013.html",
+      "title": "ダムフォン「INFOBAR ZERO」の予約が好調　誰が何を目的に買うのか？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/12/news013.html",
+      "date": "2026-12-12T04:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/12/cover_news013.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164222.html",
+      "title": "KDDIとJFA、奄美大島で子供向けサッカーイベント　中村俊輔さんらが参加",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164222.html",
+      "date": "2026-12-12T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/222/kddi.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
+      "title": "ソニー、生成AIじゃない“本物の写真”を証明する新サービス開始　「Xperia」などスマホへの搭載はどうなる？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
+      "date": "2026-12-12T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/12/cover_news005.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/12/news008.html",
+      "title": "【ダイソー】330円の「重低音ステレオイヤホン」　低音が響きやすい有線のカナル型モデル",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/12/news008.html",
+      "date": "2026-12-12T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/12/l_asa_100item_01.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164146.html",
       "title": "Spotifyの限定グッズが買える「Spotify Market」、原宿で18日まで開催",
@@ -465,17 +509,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/11/l_asa_WiMOTTA_01.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/11/news047.html",
-      "title": "縦折りスマホ「motorola razr 40」がAmazonで52％オフの5万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news047.html",
-      "date": "2026-12-11T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/11/l_asa_amazon_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/teppan/2162821.html",
       "title": "知っていると「Chrome」がさらに快適になる、タブ機能の応用方法",
       "link": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2162821.html",
@@ -529,17 +562,6 @@
       "catLabel": "端末",
       "carrier": "楽天モバイル",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163591.html",
-      "title": "KDDI、羽生結弦選手の演技を「ゼロ距離」で体感できる「氷奏のゼロ」上映　1月15日から全国8会場で",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163591.html",
-      "date": "2026-12-10T08:40:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/591/01.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/support/product_update/sc53f/index.html",
