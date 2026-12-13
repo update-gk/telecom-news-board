@@ -1,7 +1,117 @@
 {
-  "generated_at": "2026-12-12T14:26:39.880838+00:00",
+  "generated_at": "2026-12-13T05:53:25.575561+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
+      "title": "国税庁のWebサイトが約3日ぶりに復旧　e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
+      "date": "2026-12-13T05:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "trouble",
+      "catLabel": "障害・不具合",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/13/cover_news009.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news008.html",
+      "title": "楽天モバイル「30GB/月」が6カ月～1年無料に　楽天グループ第30期株主優待の注意点を整理",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news008.html",
+      "date": "2026-12-13T04:15:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/13/cover_news008.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164179.html",
+      "title": "HUAWEI、修理作業費や往復宅配料をキャンペーンで無料に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164179.html",
+      "date": "2026-12-13T02:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/179/main.jpeg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news007.html",
+      "title": "総務省会議でソフトバンクが「原則、規制なし」を提唱――宮川社長はモバイル事業に興味はあるのか",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news007.html",
+      "date": "2026-12-13T02:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ソフトバンク",
+      "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mobile.gif"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163641.html",
+      "title": "ソフトバンク、イギリスなどで国際ローミングサービスを拡充",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163641.html",
+      "date": "2026-12-13T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ソフトバンク",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/641/01-1.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html",
+      "title": "「INFOBAR ZERO」の購入をためらう理由　予備回線に最適でも「日常で使いこなしたい」本音",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news002.html",
+      "date": "2026-12-13T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/13/cover_news002.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news006.html",
+      "title": "「Google Pixel Watch 5（41mm）」がAmazonで最大13％オフの5万円台に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news006.html",
+      "date": "2026-12-13T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/13/l_asa_amazon_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163760.html",
+      "title": "NTTら、福島県只見町で「IOWN」を活用した遠隔診療の実証を開始",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163760.html",
+      "date": "2026-12-13T00:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/760/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163336.html",
+      "title": "サンワサプライ、3つの形状の電源タップ発売　1280円",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163336.html",
+      "date": "2026-12-12T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/336/001.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news003.html",
+      "title": "スマホのバッテリー容量はついに1万2000mAhを突破　HONORから「WIN RT2」が登場",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news003.html",
+      "date": "2026-12-12T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/13/cover_news003.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/12/news013.html",
       "title": "ダムフォン「INFOBAR ZERO」の予約が好調　誰が何を目的に買うのか？",
@@ -498,39 +608,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/939/iphone13.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/11/news066.html",
-      "title": "3キャリア対応のモバイルWi-Fiサービス「WiMOTTA」提供　1100円割引×24カ月も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news066.html",
-      "date": "2026-12-11T02:28:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/11/l_asa_WiMOTTA_01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/teppan/2162821.html",
-      "title": "知っていると「Chrome」がさらに快適になる、タブ機能の応用方法",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2162821.html",
-      "date": "2026-12-10T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/821/thumbnail.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/congress/2160977.html",
-      "title": "部材高騰の中で続々と登場するデバイスから見える各社の戦略とは[法林岳之・石川温・石野純也・佐藤文彦のスマホ会議（仮）]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/congress/2160977.html",
-      "date": "2026-12-10T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
       "id": "ymobile-https://www.softbank.jp/mobile/info/personal/news/internationalfailure/20261109_01/",
       "title": "【更新】ニジェールでのデータ通信利用に関するご案内",
       "link": "https://www.softbank.jp/mobile/info/personal/news/internationalfailure/20261109_01/",
@@ -539,28 +616,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "Y!mobile",
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163787.html",
-      "title": "グーグルのGemini「シンプルガイド」がiPhone対応――声でスマホ操作を支援、0.75倍のゆっくり会話も",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163787.html",
-      "date": "2026-12-10T11:00:11+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/787/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163769.html",
-      "title": "楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163769.html",
-      "date": "2026-12-10T09:35:36+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "楽天モバイル",
       "image": null
     },
     {
