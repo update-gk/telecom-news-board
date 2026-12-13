@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-13T05:53:25.575561+00:00",
+  "generated_at": "2026-12-13T21:12:11.979500+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2164191.html",
+      "title": "1年ぶりに寒いソウルで行列！ グーグル×サムスン×ジェントルモンスターのスマートグラスを購入",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164191.html",
+      "date": "2026-12-13T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/191/07.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2164168.html",
+      "title": "「牛乳パック」の見た目と「物理ノブ」の快感、CMF初スピーカーの意外な実力",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2164168.html",
+      "date": "2026-12-13T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/168/Opening.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2163282.html",
+      "title": "Midjourneyの著しい親日化で、凄いのが生成される件!!!",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2163282.html",
+      "date": "2026-12-13T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
       "title": "国税庁のWebサイトが約3日ぶりに復旧　e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
@@ -573,39 +606,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/960/sub.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163964.html",
-      "title": "ワイモバイル、「Google Pixel 10a」購入で5000円相当還元　端末代金は2年で24円",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163964.html",
-      "date": "2026-12-11T02:56:23+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "Y!mobile",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/964/pixel10a.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163961.html",
-      "title": "Googleドライブ、共有ドライブのアイテム上限を倍増",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163961.html",
-      "date": "2026-12-11T02:51:26+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/961/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163939.html",
-      "title": "認定中古「iPhone 13/14」が1万4800円～、ワイモバイルオンラインストアで",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163939.html",
-      "date": "2026-12-11T02:32:44+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "Y!mobile",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/939/iphone13.jpg"
     },
     {
       "id": "ymobile-https://www.softbank.jp/mobile/info/personal/news/internationalfailure/20261109_01/",
