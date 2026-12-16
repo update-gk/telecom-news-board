@@ -1,7 +1,359 @@
 {
-  "generated_at": "2026-12-15T11:55:49.877090+00:00",
+  "generated_at": "2026-12-16T05:49:57.505101+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1276_4871.html",
+      "title": "Opensignal社のアジア太平洋地域における5G SA通信体感分析で、auが「一貫した品質」「信頼性」部門で1位を獲得",
+      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1276_4871.html",
+      "date": "2026-12-16T05:00:04+00:00",
+      "sourceKey": "au",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1276_4870.html",
+      "title": "5G Sub6含む3周波数に対応する広帯域無線装置を2027年から商用導入",
+      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1276_4870.html",
+      "date": "2026-12-16T05:00:03+00:00",
+      "sourceKey": "au",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1276_4869.html",
+      "title": "5Gミリ波を活用した通信品質向上に向け、量産型中継器を27年から全国展開へ",
+      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1276_4869.html",
+      "date": "2026-12-16T05:00:02+00:00",
+      "sourceKey": "au",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1276_4868.html",
+      "title": "AIがAIを設計する通信エリア最適化技術を全国の通信網に導入",
+      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1276_4868.html",
+      "date": "2026-12-16T05:00:01+00:00",
+      "sourceKey": "au",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1276_4867.html",
+      "title": "AI無線制御を可能にする新世代CPU搭載の仮想化基地局を2027年から全国展開",
+      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1276_4867.html",
+      "date": "2026-12-16T05:00:00+00:00",
+      "sourceKey": "au",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165280.html",
+      "title": "シャープ「ポケとも」に見守り機能「あんしんメール」　プライバシーに配慮し様子を通知",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165280.html",
+      "date": "2026-12-16T04:18:03+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/280/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165269.html",
+      "title": "Amazon Music Unlimitedが3カ月無料、1月11日まで",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165269.html",
+      "date": "2026-12-16T04:16:58+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165265.html",
+      "title": "Windows向け「Muse」が登場、MetaのパーソナルAIエージェント　パソコンの操作も",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165265.html",
+      "date": "2026-12-16T04:14:21+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/265/Muse_icon.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165241.html",
+      "title": "「PostPet」30周年、ソニーネットワークがティザーサイト公開",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165241.html",
+      "date": "2026-12-16T04:12:39+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/241/sub.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165252.html",
+      "title": "「鬼滅の刃」初のスマホゲーム27年春配信決定、マルチプレイ対応",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165252.html",
+      "date": "2026-12-16T04:06:34+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/252/vs1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165237.html",
+      "title": "サムスン直営店とECサイトで「Holidayキャンペーン」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165237.html",
+      "date": "2026-12-16T03:40:15+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/237/cont0.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165226.html",
+      "title": "ドコモSMTBネット銀行、口座開設の紹介で双方に1000円　紹介者は最大1万円",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165226.html",
+      "date": "2026-12-16T03:38:27+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/226/main.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165225.html",
+      "title": "auが品質・安定性で首位、Opensignalのアジア太平洋の5G SA調査",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165225.html",
+      "date": "2026-12-16T03:13:04+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/225/main.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164932.html",
+      "title": "Amazon Music、2026年のCD・アナログレコード年間ランキングを発表　Snow Manや米津玄師が首位",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164932.html",
+      "date": "2026-12-16T03:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/932/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163396.html",
+      "title": "『Pokémon Sleep』年末年始の睡眠データを公開、大晦日の平均就寝は24時08分で3年連続最遅に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163396.html",
+      "date": "2026-12-16T03:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/396/07.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/special_year/enquete/2163250.html",
+      "title": "読者が選ぶ ケータイ of the Year 2026",
+      "link": "https://k-tai.watch.impress.co.jp/docs/special_year/enquete/2163250.html",
+      "date": "2026-12-16T03:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news076.html",
+      "title": "auが「一貫した品質」と「信頼性」で首位　Opensignalが5G SAの分析レポートを発表",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news076.html",
+      "date": "2026-12-16T02:52:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_asa_Opensignal_01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news075.html",
+      "title": "ソフトバンク、iPhoneとAndroidでeSIM転送が可能に　Y!mobileとLINEMOも対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news075.html",
+      "date": "2026-12-16T02:50:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "mvno",
+      "catLabel": "MVNO・格安SIM",
+      "carrier": "ソフトバンク",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/cover_news075.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165200.html",
+      "title": "auフィナンシャルサービス、充電不要の決済リング「TaP RING」発売　au PAY連携",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165200.html",
+      "date": "2026-12-16T02:48:18+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "au/KDDI",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/200/01.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165170.html",
+      "title": "ソフトバンク、iPhoneとAndroid間のeSIM転送に対応",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165170.html",
+      "date": "2026-12-16T02:23:11+00:00",
+      "sourceKey": "ktai",
+      "catKey": "mvno",
+      "catLabel": "MVNO・格安SIM",
+      "carrier": "ソフトバンク",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/170/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news072.html",
+      "title": "交通系ICカードで上高地／乗鞍高原の玄関口へ――アルピコ交通が上高地線に「Suica」導入　Suica／モバイルSuica定期券にも対応（注意点あり）",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news072.html",
+      "date": "2026-12-16T02:15:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2163354.html",
+      "title": "Anker、「iPhone 18 Pro・Pro Max」対応の高耐久性ケースとガラスフィルムを発売",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2163354.html",
+      "date": "2026-12-16T02:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/354/01-1.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news067.html",
+      "title": "6.9型ディスプレイや7000mAhバッテリー搭載の「REDMI 15 5G（4GB＋128GB）」が15％オフの約3.1万円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news067.html",
+      "date": "2026-12-16T01:34:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_lbvmnw4i103300-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news066.html",
+      "title": "約179gの軽量ボディーに6.7型有機ELを搭載した「motorola edge 60」が26％オフの4万4358円で販売中",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news066.html",
+      "date": "2026-12-16T01:26:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_71v8lcql102400-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news065.html",
+      "title": "約19分で100％充電、3眼カメラを備える「Xiaomi 13T Pro」が42％オフの6万3500円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news065.html",
+      "date": "2026-12-16T01:18:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_whgn2sup101600-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news064.html",
+      "title": "1型センサーカメラを搭載した「AQUOS R8 pro（整備済品）」が4万5976円で販売中",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news064.html",
+      "date": "2026-12-16T01:09:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_a7k9m2p4100400-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news049.html",
+      "title": "【ダイソー】770円の「オーロラカラーワイヤレスイヤホン」　きらめく3色から選べる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news049.html",
+      "date": "2026-12-16T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_asa_100item_01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news058.html",
+      "title": "心臓外科医が警鐘を鳴らす“仮面高血圧”のリスクと「HUAWEI WATCH D3」の役割　メーカーへの提言も",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news058.html",
+      "date": "2026-12-15T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/cover_news058.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2164553.html",
+      "title": "AIエージェントとも相性のいいフォルダブルスマホ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164553.html",
+      "date": "2026-12-15T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/553/1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2163381.html",
+      "title": "無料Macエディタ「CotEditor」が超絶サイコー Pro Max !!!　Jedit移行＆Geminiパイセンと色分け再現!!",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapaapple/2163381.html",
+      "date": "2026-12-15T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/381/01-1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163358.html",
+      "title": "左右分割キーボード入門におすすめの「ElimKeys Elytra」、普通の配列ですぐ使える",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163358.html",
+      "date": "2026-12-15T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/358/02.jpg"
+    },
+    {
+      "id": "ymobile-https://www.ymobile.jp/info/press/2026/26121601.html",
+      "title": "iPhone と Android 間のeSIM転送の提供開始のご案内",
+      "link": "https://www.ymobile.jp/info/press/2026/26121601.html",
+      "date": "2026-12-15T15:00:00+00:00",
+      "sourceKey": "ymobile",
+      "catKey": "mvno",
+      "catLabel": "MVNO・格安SIM",
+      "carrier": "Y!mobile",
+      "image": null
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news086.html",
       "title": "Suica・PASMOの改札処理をサーバへ移行　通信障害時でも「タッチ＆ゴー」は維持、後日精算に対応",
@@ -69,17 +421,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/011/00.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news082.html",
-      "title": "Y!mobileの認定中古「iPhone 14（128GB）」がMNPで50％オフ、約2.3万円に【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news082.html",
-      "date": "2026-12-15T07:52:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "Y!mobile",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/l_asa_sumaotoku_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164979.html",
       "title": "楽天G、第30期株主優待も楽天モバイル月30GB無料　新規株主も対象",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2164979.html",
@@ -89,28 +430,6 @@
       "catLabel": "その他",
       "carrier": "楽天モバイル",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/979/rakuten.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news078.html",
-      "title": "Apple、進化した「Siri AIで試すべき10のこと」を公開　メール一括整理や視覚検索に対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news078.html",
-      "date": "2026-12-15T07:03:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news078.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news075.html",
-      "title": "東京モノレール、QR乗車券を2027年3月13日に開始　モバイルチケットも自動改札機の直接通過に対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news075.html",
-      "date": "2026-12-15T06:45:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news075.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164948.html",
@@ -146,17 +465,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/941/01.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news065.html",
-      "title": "ソフトバンク、5G SA接続時にイベントの独自ロゴを表示　まずは「Spotify On Stage Tokyo 2026」から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news065.html",
-      "date": "2026-12-15T05:38:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ソフトバンク",
-      "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mobile.gif"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164899.html",
       "title": "サムスン「One UI 9 Watch」、「Galaxy Watch」シリーズに順次提供　バイタルサインや睡眠機能強化",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2164899.html",
@@ -190,17 +498,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/887/01.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news061.html",
-      "title": "iPhone DuoやGalaxy Z Fold 8向けアイテムなどが最大29％オフ　Spigenの「Amazonクリスマスセール」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news061.html",
-      "date": "2026-12-15T04:47:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/l_asa_Spigen_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164856.html",
       "title": "リサイクルした「メモリー」採用スマホ、2027年は約20台に1台へ 大手は慎重姿勢――カウンターポイント調査",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2164856.html",
@@ -221,17 +518,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/893/cont0.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news064.html",
-      "title": "血圧測定できるスマートウォッチ「HUAWEI WATCH D3」登場　薄型軽量化し、運動前後の測定にも対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news064.html",
-      "date": "2026-12-15T04:15:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news064.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164881.html",
@@ -256,226 +542,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/853/01.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164857.html",
-      "title": "「ソフトバンクのiPhone」アンテナ欄にイベント名、国内初",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164857.html",
-      "date": "2026-12-15T03:38:16+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "ソフトバンク",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/857/00.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164845.html",
-      "title": "povoでPrime Video「アニメタイムズ」とデータ使い放題のセット2種、690円～　3月15日まで",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164845.html",
-      "date": "2026-12-15T03:34:29+00:00",
-      "sourceKey": "ktai",
-      "catKey": "mvno",
-      "catLabel": "MVNO・格安SIM",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/845/sub.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164841.html",
-      "title": "グーグル、先回りしてタスクをこなす「Gemini agent」発表　無料プランでも",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164841.html",
-      "date": "2026-12-15T03:08:45+00:00",
-      "sourceKey": "ktai",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/841/geminiagent.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164816.html",
-      "title": "アップル、「Siri AI」の10の活用方法を紹介　メールの一括整理や健康データの確認など",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164816.html",
-      "date": "2026-12-15T03:08:42+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/816/01.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164826.html",
-      "title": "OpenAI、音声や文字でMacを高速操作できる「Skydive」提供開始",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164826.html",
-      "date": "2026-12-15T03:08:39+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/826/02.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164846.html",
-      "title": "Belkinから「Qi2 25W」対応の車載充電器が登場、冷却ファン内蔵",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164846.html",
-      "date": "2026-12-15T03:07:14+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/846/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2162637.html",
-      "title": "ファーウェイ、約15％薄くなった「HUAWEI WATCH D3 ウェアラブル血圧計」発表　運動前後の測定も対応",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2162637.html",
-      "date": "2026-12-15T02:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164586.html",
-      "title": "シャオミ、自動ゴミ収集ドック付きコードレス掃除機「Mijia コードレス掃除機 4 Max」発売　早割で5万9800円",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164586.html",
-      "date": "2026-12-15T01:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/586/01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news039.html",
-      "title": "7500mAhバッテリー搭載のエントリーモデル「REDMI 17（128GB）」、Amazonで22％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news039.html",
-      "date": "2026-12-15T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/l_asa_amazon_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
-      "title": "「iOS 27.3」配信開始　「Siri AI」で写真やメールを最大1000件一括操作可能に　SafariやiPhone Duoの新機能も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
-      "date": "2026-12-15T00:07:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news055.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164750.html",
-      "title": "iPhone向け「iOS 27.3」提供開始、Siri AI強化など",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164750.html",
-      "date": "2026-12-14T21:32:03+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/750/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164727.html",
-      "title": "「d払い」の現金化をうたう悪質な勧誘に注意、ドコモが呼びかけ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164727.html",
-      "date": "2026-12-14T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/727/docomo.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2164562.html",
-      "title": "電子書籍人気ランキング（12月4日～12月10日）",
-      "link": "https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2164562.html",
-      "date": "2026-12-14T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/include/common/p01/images/logo/ktw.l.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/14/news060.html",
-      "title": "【ITmedia Mobile25周年祝辞】サムスン電子ジャパン：初代GALAXY Sの衝撃、Note、折りたたみまで“新しい体験”を追求",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news060.html",
-      "date": "2026-12-14T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/l_st52693_samusungm-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news005.html",
-      "title": "「iPhone Duo」にケースを付けたら画面端が押しにくい？　「左端を移動」で表示をずらす設定方法と、オン／オフの差を検証",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news005.html",
-      "date": "2026-12-14T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news005.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164731.html",
-      "title": "「au PAY カード」、申込審査の結果通知に遅れ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164731.html",
-      "date": "2026-12-14T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/731/aupay.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2164243.html",
-      "title": "2台買っても1つ分しかもらえなかったGalaxyの予約購入キャンペーン",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164243.html",
-      "date": "2026-12-14T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2164130.html",
-      "title": "アップル初のスマートディスプレイ「HomeView」が日本語対応、他社AI開放で見えた新たな可能性",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2164130.html",
-      "date": "2026-12-14T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/130/photo_3.jpeg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163374.html",
-      "title": "冬の足元はかかとまで、無印良品の携帯用ルームシューズがとても快適",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163374.html",
-      "date": "2026-12-14T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/15/news044.html",
-      "title": "実は“名無し”の「Suicaのペンギン」　新キャラ「B案」に名前を付けるのはなぜ？",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news044.html",
-      "date": "2026-12-14T15:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news044.jpg"
-    },
-    {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261215_02/",
       "title": "ソフトバンク、グローバル展開に向けた新たなブランドコンセプト「AI INNOVENDOR」を発表",
       "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261215_02/",
@@ -496,61 +562,6 @@
       "catLabel": "その他",
       "carrier": "ソフトバンク",
       "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/14/news082.html",
-      "title": "西武・そごうが電子マネー「nanaco」の取扱いを2027年5月末で終了　決済とチャージが利用不可に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news082.html",
-      "date": "2026-12-14T13:43:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/cover_news082.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/14/news081.html",
-      "title": "NHK ONE、紅白生放送中でも見たい歌唱シーンへ即座に移動可能に　「チャプター機能」追加",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news081.html",
-      "date": "2026-12-14T12:21:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/cover_news081.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164716.html",
-      "title": "ヨドバシカメラに不正アクセス、メールアドレス1000万件超が外部流出",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164716.html",
-      "date": "2026-12-14T10:42:33+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/716/sub.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164705.html",
-      "title": "ディズニープラス、佐藤龍我主演ドラマ「8月31日のロングサマー」を1月から独占配信　新キャストも発表",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164705.html",
-      "date": "2026-12-14T09:57:14+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/705/01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/14/news078.html",
-      "title": "Google Storeで「ホリデーセール」開催　Pixel 11 ProシリーズやPixel Watch 5などが対象",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news078.html",
-      "date": "2026-12-14T09:32:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/l_asa_Google_01.jpg"
     },
     {
       "id": "docomo-https://www.sugotoku.docomo.ne.jp/cs/contents/index.html",
@@ -905,28 +916,6 @@
       "image": null
     },
     {
-      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1254_4838.html",
-      "title": "au、つながる体感No.1国内5連覇記念「つながる大感謝祭」を12月1日から開催",
-      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1254_4838.html",
-      "date": "2026-11-30T01:00:01+00:00",
-      "sourceKey": "au",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": null
-    },
-    {
-      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1238_4822.html",
-      "title": "各種エンタメコンテンツがセットになった料金プランの改定について",
-      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1238_4822.html",
-      "date": "2026-11-30T01:00:00+00:00",
-      "sourceKey": "au",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": null
-    },
-    {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261130_01/",
       "title": "人事について",
       "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261130_01/",
@@ -949,17 +938,6 @@
       "image": null
     },
     {
-      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1261_4845.html",
-      "title": "TBS×ユニバーサル ミュージック×KDDI 新人アーティスト発掘プロジェクト「SCAN」始動",
-      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1261_4845.html",
-      "date": "2026-11-27T03:00:00+00:00",
-      "sourceKey": "au",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": null
-    },
-    {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261127_01/",
       "title": "日本初、「Infrinia AI Cloud OS」が「Kubernetes Conformance」と「Kubernetes AI Conformance」の二つの認証を取得～国際的な標準仕様への準拠により、AIワークロードの相互運用性の向上とグローバル展開を推進～",
       "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261127_01/",
@@ -968,17 +946,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "ソフトバンク",
-      "image": null
-    },
-    {
-      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
-      "title": "Xのデータ利活用に関する包括的なパートナーシップ契約を締結",
-      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1253_4839.html",
-      "date": "2026-11-26T04:00:00+00:00",
-      "sourceKey": "au",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
       "image": null
     },
     {
@@ -1056,17 +1023,6 @@
       "catKey": "other",
       "catLabel": "その他",
       "carrier": "Y!mobile",
-      "image": null
-    },
-    {
-      "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1244_4831.html",
-      "title": "「UQ親子応援割」を提供開始",
-      "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1244_4831.html",
-      "date": "2026-11-18T02:00:00+00:00",
-      "sourceKey": "au",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
       "image": null
     },
     {
@@ -1330,17 +1286,6 @@
       "sourceKey": "ymobile",
       "catKey": "mvno",
       "catLabel": "MVNO・格安SIM",
-      "carrier": "Y!mobile",
-      "image": null
-    },
-    {
-      "id": "ymobile-https://www.softbank.jp/corp/news/info/2026/20261023_01/",
-      "title": "緊急速報メールの配信再開について",
-      "link": "https://www.softbank.jp/corp/news/info/2026/20261023_01/",
-      "date": "2026-10-25T15:00:00+00:00",
-      "sourceKey": "ymobile",
-      "catKey": "other",
-      "catLabel": "その他",
       "carrier": "Y!mobile",
       "image": null
     },
