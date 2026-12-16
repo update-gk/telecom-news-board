@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-16T16:57:48.119515+00:00",
+  "generated_at": "2026-12-16T23:54:46.054260+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/17/news006.html",
+      "title": "薄型スマホのブームは終わった？　iPhone Airの後継が出ない中、Huaweiが「Mate 90 Air」を出せた理由",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news006.html",
+      "date": "2026-12-16T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/17/cover_news006.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165399.html",
       "title": "今年の汚れを吹っ飛ばせ！ HiKOKIの電動エアダスター",
@@ -496,61 +507,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/354/01-1.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news067.html",
-      "title": "6.9型ディスプレイや7000mAhバッテリー搭載の「REDMI 15 5G（4GB＋128GB）」が15％オフの約3.1万円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news067.html",
-      "date": "2026-12-16T01:34:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_lbvmnw4i103300-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news066.html",
-      "title": "約179gの軽量ボディーに6.7型有機ELを搭載した「motorola edge 60」が26％オフの4万4358円で販売中",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news066.html",
-      "date": "2026-12-16T01:26:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_71v8lcql102400-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news065.html",
-      "title": "約19分で100％充電、3眼カメラを備える「Xiaomi 13T Pro」が42％オフの6万3500円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news065.html",
-      "date": "2026-12-16T01:18:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_whgn2sup101600-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news064.html",
-      "title": "1型センサーカメラを搭載した「AQUOS R8 pro（整備済品）」が4万5976円で販売中",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news064.html",
-      "date": "2026-12-16T01:09:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_amazon_a7k9m2p4100400-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/16/news049.html",
-      "title": "【ダイソー】770円の「オーロラカラーワイヤレスイヤホン」　きらめく3色から選べる",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news049.html",
-      "date": "2026-12-16T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/16/l_asa_100item_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2164553.html",
