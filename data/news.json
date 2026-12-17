@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-17T12:44:32.052547+00:00",
+  "generated_at": "2026-12-17T19:38:02.089908+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
+      "title": "超特急“おさなな”コンビ出演、GalaxyのWebCM公開",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/820/kv.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2165763.html",
+      "title": "Pixel 11 Proに突然やってきた「通知オーガナイザー」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2165763.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/763/01-1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165442.html",
+      "title": "クアルコム、aiMotiveの買収完了　自動運転「Snapdragon Ride」を強化",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165442.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/442/00.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165436.html",
+      "title": "Vポイントが\"アマゾン\"でも利用可能に、対象カードの還元率は0.6％アップ　記念キャンペーンも",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165436.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/436/001.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/teppan/2164965.html",
+      "title": "「Safari」なら仕事と趣味のタブを即切り替え、邪魔な表示のカットやフルページ保存までできる",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2164965.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/965/icon.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/congress/2164687.html",
+      "title": "不祥事が続くドコモと課題の残る楽天モバイルの今後はどうなる[法林岳之・石川温・石野純也・佐藤文彦のスマホ会議（仮）]",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/congress/2164687.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": null
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165839.html",
       "title": "「Apple TV」年末年始のおすすめ10選、話題の映画や完結控えるドラマを紹介",
@@ -432,17 +498,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/576/cont0.jpg"
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/topic/special/2163010.html",
-      "title": "IIJから「OPPO Find X10／X10 Pro Max」発売、MNPで15万9800円～[Sponsored]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2163010.html",
-      "date": "2026-12-17T01:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/010/findx10x10pm.jpg"
-    },
-    {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/17/news038.html",
       "title": "充電ケースでタッチ操作できる　ワイヤレスイヤフォン「JBL TOUR PRO 3」がAmazonで32％オフ",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news038.html",
@@ -452,50 +507,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/17/l_asa_amazon_01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165399.html",
-      "title": "今年の汚れを吹っ飛ばせ！ HiKOKIの電動エアダスター",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165399.html",
-      "date": "2026-12-16T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/399/01-1.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/review/2165313.html",
-      "title": "トリプル2億画素を搭載した「OPPO Find X10 Pro Max」はおサイフケータイ非対応でも買いか",
-      "link": "https://k-tai.watch.impress.co.jp/docs/review/2165313.html",
-      "date": "2026-12-16T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/313/01-1.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/value/2165221.html",
-      "title": "auのサブスク付き料金プランが23日受付終了へ、「DAZN」目当てなら駆け込み契約がおトクな理由",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/value/2165221.html",
-      "date": "2026-12-16T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/221/1.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
-      "title": "なぜライターは自分用のテキストエディタを作るのか。それは茨の道だというのに",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164566.html",
-      "date": "2026-12-16T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/566/001.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261217_02/",
@@ -540,17 +551,6 @@
       "catLabel": "料金プラン",
       "carrier": "UQ mobile",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165343.html",
-      "title": "人混みや屋内でもつながる5Gへ――KDDIが通信品質への取り組みを説明、AI搭載基地局を2027年導入",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165343.html",
-      "date": "2026-12-16T10:38:18+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/343/01.jpg"
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1276_4871.html",
