@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-17T19:38:02.089908+00:00",
+  "generated_at": "2026-12-18T00:20:58.710746+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
+      "title": "10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
+      "date": "2026-12-17T23:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news030.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
       "title": "超特急“おさなな”コンビ出演、GalaxyのWebCM公開",
@@ -496,17 +507,6 @@
       "catLabel": "その他",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/576/cont0.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/17/news038.html",
-      "title": "充電ケースでタッチ操作できる　ワイヤレスイヤフォン「JBL TOUR PRO 3」がAmazonで32％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news038.html",
-      "date": "2026-12-17T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/17/l_asa_amazon_01.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261217_02/",
