@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-18T09:20:50.503362+00:00",
+  "generated_at": "2026-12-18T17:35:28.336302+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166188.html",
+      "title": "ワイモバイルが年末年始セール、事務手数料無料やスマホ一括1円など　2027年1月12日まで",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166188.html",
+      "date": "2026-12-18T10:55:27+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "Y!mobile",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/188/01.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166114.html",
+      "title": "Box、Claude向けプラグイン強化　Anthropicと提携拡大",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166114.html",
+      "date": "2026-12-18T09:24:46+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html",
+      "title": "「INFOBAR ZERO」はメーカーには作れない“好き”から始まったプロジェクト　復活の舞台裏をKDDI砂原哲氏に聞く",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html",
+      "date": "2026-12-18T09:20:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news103.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166088.html",
       "title": "PayPayにお年玉向けの「ポチ袋」、2027年の干支など4種類",
@@ -78,6 +111,17 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/054/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news100.html",
+      "title": "日本初の「Muse」ポップアップイベントを六本木で開催　Jollyの限定グッズが当たるチャンスも",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news100.html",
+      "date": "2026-12-18T08:01:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_Meta_01.jpg"
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news099.html",
@@ -474,28 +518,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/839/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165806.html",
-      "title": "ドコモ、11月の5G SA通信障害は6月にも不具合の兆しか　再発時は1時間以内復旧へ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165806.html",
-      "date": "2026-12-17T10:31:55+00:00",
-      "sourceKey": "ktai",
-      "catKey": "trouble",
-      "catLabel": "障害・不具合",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/806/040150927.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165794.html",
-      "title": "Amazon、「Amazonふるさと納税」2周年　今年の人気返礼品ランキングを発表",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165794.html",
-      "date": "2026-12-17T09:33:48+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/794/01.jpg"
     },
     {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1285_4874.html",
