@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-19T04:44:30.826354+00:00",
+  "generated_at": "2026-12-19T11:46:29.387365+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/19/news013.html",
+      "title": "“3年前”の新品フォルダブルスマホの特価セールが話題に　古いスマホに興味を示すのはなぜなのか？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/19/news013.html",
+      "date": "2026-12-19T06:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news013.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
+      "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
+      "date": "2026-12-19T04:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news001.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news101.html",
       "title": "Suicaの新キャラ「B案」紫のうさぎを描いたのは誰？　原案者・世戸ヒロアキ氏は「みんなの銀行」アプリのイラストも手掛けていた",
@@ -485,28 +507,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/939/00.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html",
-      "title": "Meta「Muse」がリアルタイム音声対話に対応　表情が変わるアバターと旅行計画や面接練習",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html",
-      "date": "2026-12-18T02:36:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news075.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news072.html",
-      "title": "シャープ、法人向けウェアラブル健康管理「LINC Biz health」提供　従業員の睡眠やストレスを把握",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news072.html",
-      "date": "2026-12-18T02:22:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_LINCBizhealth_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
