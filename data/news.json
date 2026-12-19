@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-18T21:47:18.116192+00:00",
+  "generated_at": "2026-12-19T04:44:30.826354+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news101.html",
+      "title": "Suicaの新キャラ「B案」紫のうさぎを描いたのは誰？　原案者・世戸ヒロアキ氏は「みんなの銀行」アプリのイラストも手掛けていた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news101.html",
+      "date": "2026-12-19T03:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news101.png"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
+      "title": "ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
+      "date": "2026-12-19T02:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/19/cover_news012.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166187.html",
+      "title": "AULUMU、映画「デューン 砂の惑星 PART3」とコラボしたiPhoneケースなど発売",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166187.html",
+      "date": "2026-12-19T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/187/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/19/news003.html",
+      "title": "トリプル5000万画素カメラ搭載スマホ「Xiaomi 15」、Amazonで15％オフの約10万円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/19/news003.html",
+      "date": "2026-12-19T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/19/l_asa_amazon_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165047.html",
+      "title": "日本発の招待制SNS「Que」が登場、毎日のお題に写真や文字で回答",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165047.html",
+      "date": "2026-12-19T00:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/047/10.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166195.html",
+      "title": "auじぶん銀行、1年もの円定期預金を最大年2.30％相当に引き上げ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166195.html",
+      "date": "2026-12-18T23:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/195/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165062.html",
+      "title": "楽天銀行、1900万口座を突破　約9カ月で100万口座増",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165062.html",
+      "date": "2026-12-18T23:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/062/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165061.html",
+      "title": "楽天シンフォニー、ベトナム国有通信グループとオープンRAN試験や経済圏構築で協業へ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165061.html",
+      "date": "2026-12-18T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/061/00.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165295.html",
       "title": "グーグル、高速判定特化AI「Gemini Decision 2」提供開始",
@@ -421,28 +509,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_LINCBizhealth_01.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news056.html",
-      "title": "【ワークマン】3900円の「デイクロスバックパック」　日常利用から旅行まで対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news056.html",
-      "date": "2026-12-18T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_100item_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
-      "title": "10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
-      "date": "2026-12-17T23:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news030.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
       "title": "超特急“おさなな”コンビ出演、GalaxyのWebCM公開",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
@@ -452,61 +518,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/820/kv.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2165763.html",
-      "title": "Pixel 11 Proに突然やってきた「通知オーガナイザー」",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2165763.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/763/01-1.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165442.html",
-      "title": "クアルコム、aiMotiveの買収完了　自動運転「Snapdragon Ride」を強化",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165442.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/442/00.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165436.html",
-      "title": "Vポイントが\"アマゾン\"でも利用可能に、対象カードの還元率は0.6％アップ　記念キャンペーンも",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165436.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/436/001.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/teppan/2164965.html",
-      "title": "「Safari」なら仕事と趣味のタブを即切り替え、邪魔な表示のカットやフルページ保存までできる",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2164965.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/965/icon.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/congress/2164687.html",
-      "title": "不祥事が続くドコモと課題の残る楽天モバイルの今後はどうなる[法林岳之・石川温・石野純也・佐藤文彦のスマホ会議（仮）]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/congress/2164687.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": null
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261218_01/",
