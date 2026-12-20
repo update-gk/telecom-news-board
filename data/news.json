@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-20T11:53:40.123312+00:00",
+  "generated_at": "2026-12-20T17:05:47.970172+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html",
+      "title": "写真のホコリ取りはAIに丸投げ!!!",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html",
+      "date": "2026-12-20T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/735/01-1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2165035.html",
+      "title": "足を怪我してしまった今秋、筆者の相棒はAIでした",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2165035.html",
+      "date": "2026-12-20T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/035/01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163370.html",
+      "title": "オタ仲間に薦めまくっている“動く缶バッジ”、「Adget Can-Badge」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163370.html",
+      "date": "2026-12-20T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/370/001.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news008.html",
       "title": "ソフトバンクが全国に広がる5G SAネットワークをアピール――「通信接続率MAP」で掲載されていない市区町村があるのはなぜだ",
@@ -496,39 +529,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165947.html",
-      "title": "ビックカメラで「d払い」を使うと最大4000ポイント還元、店舗もWebも対象のキャンペーン",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165947.html",
-      "date": "2026-12-18T03:26:32+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/947/01.jpeg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165958.html",
-      "title": "Nothingホリデーセール、最大38％オフ　「Ear (3a)」や「CMF Speaker」も対象に",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165958.html",
-      "date": "2026-12-18T03:23:02+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165953.html",
-      "title": "auで「年末年始おトクキャンペーン」、「Pixel Watch 5」が1.5万円引き",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165953.html",
-      "date": "2026-12-18T02:56:51+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/953/cont0.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261218_01/",
