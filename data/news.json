@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-19T21:05:07.440477+00:00",
+  "generated_at": "2026-12-20T04:33:15.659033+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html",
+      "title": "Nokiaに育てられ、折りたたみスマホが手放せなくなった25年　世界中で海外端末を追い続けた歩み",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html",
+      "date": "2026-12-20T02:30:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/20/cover_news007.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news006.html",
+      "title": "【ワークマン】3900円の「デイクロス2wayショルダートート」　荷物量に合わせて使い分けられる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/20/news006.html",
+      "date": "2026-12-20T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/20/l_asa_100item_01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
+      "title": "Huaweiが5年ぶりにサブブランドを復活　新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
+      "date": "2026-12-19T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/20/cover_news001.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/19/news013.html",
       "title": "“3年前”の新品フォルダブルスマホの特価セールが話題に　古いスマホに興味を示すのはなぜなのか？",
@@ -410,17 +443,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/986/gemini.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
-      "title": "12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
-      "date": "2026-12-18T03:45:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_amazon_k7m2p9x4124400-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165936.html",
       "title": "カード型AIボイスレコーダー「Rimo Recorder」発売、1万6800円",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2165936.html",
@@ -443,17 +465,6 @@
       "image": null
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news079.html",
-      "title": "185Hz駆動ディスプレイと2億画素カメラを備えた「POCO F9 Pro 5G」が5％オフの11万3810円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news079.html",
-      "date": "2026-12-18T03:38:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_amazon_8k9x2m4p123600-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165947.html",
       "title": "ビックカメラで「d払い」を使うと最大4000ポイント還元、店舗もWebも対象のキャンペーン",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2165947.html",
@@ -474,17 +485,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": null
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html",
-      "title": "ライカ5倍望遠カメラやFeliCaに対応した「Xiaomi 15T Pro（12GB＋512GB）」が6％オフの11万2482円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html",
-      "date": "2026-12-18T03:21:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_amazon_a7k9m2p4122000-01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165953.html",
