@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-20T17:05:47.970172+00:00",
+  "generated_at": "2026-12-20T21:21:39.642149+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/mca/2166001.html",
+      "title": "国内キャリア投資は2025年度に約2.5兆円へ拡大",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/mca/2166001.html",
+      "date": "2026-12-20T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/001/00.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html",
       "title": "写真のホコリ取りはAIに丸投げ!!!",
@@ -410,17 +421,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/cover_news092.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/18/news081.html",
-      "title": "モバイルSuica利用者内のteppay利用率は？　ポイント還元率で行動変化も　ICT総研のコード決済調査",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news081.html",
-      "date": "2026-12-18T06:11:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/18/l_asa_ICT_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166046.html",
       "title": "ドコモSMTBネット銀行が「おまかせ運用」開始、AIが市場を予測して自動運用",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2166046.html",
@@ -518,17 +518,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/936/04.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165968.html",
-      "title": "アンカー、ノートパソコンのバッテリー劣化を抑える充電器",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165968.html",
-      "date": "2026-12-18T03:38:41+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261218_01/",
