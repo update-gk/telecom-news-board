@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-20T04:33:15.659033+00:00",
+  "generated_at": "2026-12-20T11:53:40.123312+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news008.html",
+      "title": "ソフトバンクが全国に広がる5G SAネットワークをアピール――「通信接続率MAP」で掲載されていない市区町村があるのはなぜだ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/20/news008.html",
+      "date": "2026-12-20T04:45:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ソフトバンク",
+      "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mobile.gif"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html",
       "title": "Nokiaに育てられ、折りたたみスマホが手放せなくなった25年　世界中で海外端末を追い続けた歩み",
@@ -23,6 +34,28 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/20/l_asa_100item_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165100.html",
+      "title": "ソフトバンクとLDHのAIダンス練習アプリが進化、振付ごとの改善点をAIが提案",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165100.html",
+      "date": "2026-12-19T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ソフトバンク",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/100/02.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2164929.html",
+      "title": "Pontaパス会員限定、「じゃらんnet」の宿泊予約で全額還元が当たる　上限10万ポイント",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2164929.html",
+      "date": "2026-12-19T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2164/929/main.png"
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
@@ -496,28 +529,6 @@
       "catLabel": "キャンペーン",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/953/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165939.html",
-      "title": "Meta、「Muse」の音声会話機能を日本で提供開始",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165939.html",
-      "date": "2026-12-18T02:54:07+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/939/00.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
-      "title": "超特急“おさなな”コンビ出演、GalaxyのWebCM公開",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165820.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/820/kv.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261218_01/",
