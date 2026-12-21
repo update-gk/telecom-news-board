@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-21T14:46:57.081575+00:00",
+  "generated_at": "2026-12-21T22:27:24.245785+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/22/news003.html",
+      "title": "「iPhone Duo」の7.6型画面はiPadのように使える？　Split Viewは「1：1固定」、縦向きで2画面にするワザも",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news003.html",
+      "date": "2026-12-21T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/cover_news003.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2166706.html",
+      "title": "国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2166706.html",
+      "date": "2026-12-21T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/706/00.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2166703.html",
+      "title": "1つの画面に2つの頭脳！　「XREAL AURA」とGalaxy Z Flip8でミニマムなモバイルワーク環境を実現",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2166703.html",
+      "date": "2026-12-21T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/703/MW_gfp8_05_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162094.html",
+      "title": "ケースをつなげばペアリング不要！　“3台目”のパソコンや機内エンタメでも使いやすい「JBL TOUR PRO 3」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162094.html",
+      "date": "2026-12-21T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/094/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/21/news081.html",
+      "title": "三菱UFJ銀行、スマホの不正プログラム感染へ注意喚起　口座から不正送金の恐れ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news081.html",
+      "date": "2026-12-21T13:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/21/l_asa_MUFG_01.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166669.html",
       "title": "インプレス、「CLUB Impress」「GANREF」で不正アクセスを確認　個人情報漏洩の可能性",
@@ -408,39 +463,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/130/main.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166138.html",
-      "title": "メルカリ、氏名住所など7216人分漏洩の可能性　社内APIの設定が原因",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166138.html",
-      "date": "2026-12-18T08:29:04+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/138/mercari.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166057.html",
-      "title": "公取委が「スマホ法」施行1年の報告書、手数料の是非は未判断・AI規制も視野",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166057.html",
-      "date": "2026-12-18T08:16:07+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/057/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166054.html",
-      "title": "PayPay銀行の普通預金金利、ポイント込みで最大年0.9％相当へ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166054.html",
-      "date": "2026-12-18T08:10:30+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/054/01.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261218_01/",
