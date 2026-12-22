@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-22T16:35:13.533683+00:00",
+  "generated_at": "2026-12-22T22:53:35.007990+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2166854.html",
+      "title": "電子書籍人気ランキング（12月11日～12月17日）",
+      "link": "https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2166854.html",
+      "date": "2026-12-22T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/include/common/p01/images/logo/ktw.l.png"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2167078.html",
       "title": "スマホ充電もできる電動空気入れ、車載しておくと何かと便利",
@@ -399,28 +410,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/cover_news072.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/22/news071.html",
-      "title": "メルカリ、MetaのAIエージェント「Muse」に対応　会話で商品検索から出品・管理まで完結",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news071.html",
-      "date": "2026-12-22T02:12:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/cover_news071.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/22/news070.html",
-      "title": "11型「iPad Air（M4、128GB）」が8％オフの11万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news070.html",
-      "date": "2026-12-22T01:28:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/l_amazon_k7m2p9x4102600-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166744.html",
       "title": "「iOS 27.3.1」提供開始、iPhone向けにセキュリティ向上",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2166744.html",
@@ -430,28 +419,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/744/cont0.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/22/news057.html",
-      "title": "【ワークマン】2500円の「薬屋のひとりごと」ウォレットショルダー」　お薬手帳やペットボトルを収納可能",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news057.html",
-      "date": "2026-12-22T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/l_asa_100item_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/22/news065.html",
-      "title": "【ITmedia Mobile25周年祝辞】ソニー：ジョグダイヤルからpremini、そしてXperiaまで「好き」を追求した製品の数々",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news065.html",
-      "date": "2026-12-22T00:07:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/cover_news065.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2166706.html",
@@ -529,17 +496,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/590/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166619.html",
-      "title": "「Wesmo!」アプリがアップデート、QRコード送金機能が拡充",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166619.html",
-      "date": "2026-12-21T08:19:42+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/619/cont0.jpg"
     },
     {
       "id": "docomo-https://www.sugotoku.docomo.ne.jp/cs/contents/index.html",
