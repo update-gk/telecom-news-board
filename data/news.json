@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-23T13:29:06.479760+00:00",
+  "generated_at": "2026-12-23T20:30:32.724413+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167459.html",
+      "title": "ドコモ、1月の「dポイント」キャンペーン　青山商事で300万ポイント山分けなど",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167459.html",
+      "date": "2026-12-23T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/459/02.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2167399.html",
+      "title": "鳴る電話、かけるも受けもAIで、人の声なき父のケータイ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2167399.html",
+      "date": "2026-12-23T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167359.html",
+      "title": "グーグル、AIエージェントの操作をリアルタイムで監視　「Gemini」アプリなどに導入",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167359.html",
+      "date": "2026-12-23T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/359/google.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/value/2167090.html",
+      "title": "iPhoneで「Rakuten Link」がデフォルト通話に、月1100円のかけ放題は必要？　着信・SMSの注意点",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/value/2167090.html",
+      "date": "2026-12-23T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/090/1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162997.html",
+      "title": "1万4660円の平成レトロ音楽プレイヤー「Snowsky ECHO NANO」、スマホ外部アンプとしても活躍",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162997.html",
+      "date": "2026-12-23T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/997/02.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/23/news087.html",
+      "title": "ライカの3眼カメラを搭載したコンパクトスマホ「Xiaomi 15」がタイムセールで10％オフの8万9008円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news087.html",
+      "date": "2026-12-23T12:48:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/23/l_amazon_a7K9m2P4214300-01.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/23/news086.html",
       "title": "ライカ監修の光学2.9倍望遠カメラ搭載「AQUOS R11」が11％オフの14万5978円に",
@@ -410,17 +476,6 @@
       "image": null
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/22/news103.html",
-      "title": "海外と日本で名前が違うブランドや商品には理由がある――2026年を振り返る（2月編）",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news103.html",
-      "date": "2026-12-22T14:30:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/22/cover_news103.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167031.html",
       "title": "メルカリ、MetaのAIエージェント「Muse」から出品・管理が可能に",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2167031.html",
@@ -485,61 +540,6 @@
       "catLabel": "キャンペーン",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/894/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166897.html",
-      "title": "Amazonの衛星ネット「Amazon Leo」、配備数が450基超に　24基を追加打ち上げ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166897.html",
-      "date": "2026-12-22T07:27:35+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/897/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166910.html",
-      "title": "日本のOura Ringユーザー、平均睡眠時間は6時間26分　37カ国・地域で最短水準",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166910.html",
-      "date": "2026-12-22T07:16:53+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/910/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166936.html",
-      "title": "メガバンクや決済アプリでOS・アプリ更新の呼びかけ相次ぐ、iOS 18未満終了やAndroid旧版の停止も",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166936.html",
-      "date": "2026-12-22T07:12:51+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166849.html",
-      "title": "スマートバンク、AIエージェント決済の課題解決へ協業企業を募集",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166849.html",
-      "date": "2026-12-22T04:46:01+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/849/02.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2166875.html",
-      "title": "楽天ペイアプリの「楽天カードタッチ決済」27年2月に終了へ、Google Payに移行を",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2166875.html",
-      "date": "2026-12-22T04:45:37+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "楽天モバイル",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/875/01.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
