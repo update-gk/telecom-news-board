@@ -1,7 +1,150 @@
 {
-  "generated_at": "2026-12-24T10:00:27.137530+00:00",
+  "generated_at": "2026-12-24T18:34:15.766591+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167828.html",
+      "title": "d払い、1月から全国3地域で還元キャンペーン 最大100％抽選やスタンプ企画",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167828.html",
+      "date": "2026-12-24T15:01:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167793.html",
+      "title": "冬のモバイルバッテリー火災に要注意、事故の91.1％が出火――暖房・結露や大掃除の廃棄で",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167793.html",
+      "date": "2026-12-24T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/793/01.png"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/teppan/2167468.html",
+      "title": "うっかり消してしまった過去の通知も検索して見つけられる「Saksi」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/teppan/2167468.html",
+      "date": "2026-12-24T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/468/thumbnail.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/china/2167318.html",
+      "title": "背面画面AIスマホ「HONOR 700」やファーウェイ新ブランド「OSTA」登場――11月の中国5Gスマホ14機種",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/china/2167318.html",
+      "date": "2026-12-24T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/318/wt261219.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html",
+      "title": "データ通信不可の「INFOBAR ZERO」はどう使う？　最適な活用法とおすすめSIM／プランを徹底検証",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html",
+      "date": "2026-12-24T15:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "price",
+      "catLabel": "料金プラン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news060.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news104.html",
+      "title": "スマホや鍵を斜め掛けでもリュックサックに取り付けても持ち歩ける「DOD ウサンポッケ」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news104.html",
+      "date": "2026-12-24T12:49:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news104.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news098.html",
+      "title": "Ankerの睡眠用イヤフォン「Soundcore Sleep A30」がお得に変えるチャンス　周囲のいびきに合わせて再生されるマスキング音などが特徴",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news098.html",
+      "date": "2026-12-24T12:07:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news098.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html",
+      "title": "スマホジンバル「Insta360 Flow 2 Pro」があれば、動き回る人物やペットをスマホで自動追尾しながら撮影できる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html",
+      "date": "2026-12-24T11:52:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news092.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167789.html",
+      "title": "「水ダウ」名探偵津田が8日間で662万再生、TVerのバラエティ記録更新",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167789.html",
+      "date": "2026-12-24T11:43:15+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/789/00.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html",
+      "title": "総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意　「社会的影響は極めて大きい」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html",
+      "date": "2026-12-24T11:43:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "trouble",
+      "catLabel": "障害・不具合",
+      "carrier": "ドコモ",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_st52693_somu-01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news089.html",
+      "title": "Wi-Fiは人感にも使えるんです／スマホのスペックアップが鈍化している？――2026年を振り返る（4月編）",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news089.html",
+      "date": "2026-12-24T11:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news089.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167823.html",
+      "title": "毎年恒例、サンタさんの追跡がスタート　NORADやグーグルなど",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167823.html",
+      "date": "2026-12-24T10:38:01+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
+      "title": "dカードの還元率が2027年1月から0.5％に半減　これまで通り1％還元を維持する方法は？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
+      "date": "2026-12-24T10:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news088.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
       "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
@@ -12,6 +155,17 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/805/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html",
+      "title": "OCNがサービス開始30周年　ドコモが記念キャンペーン、3000ポイント当たるチャンス",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html",
+      "date": "2026-12-24T09:40:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ドコモ",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_docomo_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
@@ -300,17 +454,6 @@
       "image": null
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news049.html",
-      "title": "有線イヤフォンを飾る「#イヤホンデコ」が広がる理由　“推し色”の編み込みやチャームで、まるで令和の「デコ電」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news049.html",
-      "date": "2026-12-23T23:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news049.png"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167459.html",
       "title": "ドコモ、1月の「dポイント」キャンペーン　青山商事で300万ポイント山分けなど",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2167459.html",
@@ -408,72 +551,6 @@
       "catLabel": "キャンペーン",
       "carrier": "ドコモ",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/298/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167373.html",
-      "title": "「au PAY」27年1月の自治体還元は秋田市30％・枚方市15％、上限最大6000円",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167373.html",
-      "date": "2026-12-23T08:06:17+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/373/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167353.html",
-      "title": "携帯電話、6回線目以降の契約は拒否可能に　総務省が省令案",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167353.html",
-      "date": "2026-12-23T07:36:29+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/353/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167347.html",
-      "title": "ワイモバイル、他社から乗り換えでiPhone 16が9万5904円、かんたんスマホ5は1円　オンラインストアで",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167347.html",
-      "date": "2026-12-23T07:04:07+00:00",
-      "sourceKey": "ktai",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": "Y!mobile",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/347/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167327.html",
-      "title": "「VIVANT」で動画生成AI「Veo」活用　グーグルが国内事例を紹介",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167327.html",
-      "date": "2026-12-23T07:03:53+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/327/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167256.html",
-      "title": "LINEギフトに「ビックカメラ専用QUOカードPay」、最大2万円分",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167256.html",
-      "date": "2026-12-23T04:10:50+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/256/02.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167228.html",
-      "title": "ワイモバイル、「PayPay」決済1回で翌月最大5GBプレゼント　27年1月～",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167228.html",
-      "date": "2026-12-23T04:06:42+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "Y!mobile",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/228/sub.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261223_01/",
