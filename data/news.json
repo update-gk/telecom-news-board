@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-23T20:30:32.724413+00:00",
+  "generated_at": "2026-12-24T01:16:11.548684+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "docomo-https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article241/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article241",
+      "title": "あなたとドコモ 新着記事：地域の想いを、子どもたちの居場所へ。バスケットゴールから広がる応援の輪",
+      "link": "https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article241/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article241",
+      "date": "2026-12-24T01:00:00+00:00",
+      "sourceKey": "docomo",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": null
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news049.html",
+      "title": "有線イヤフォンを飾る「#イヤホンデコ」が広がる理由　“推し色”の編み込みやチャームで、まるで令和の「デコ電」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news049.html",
+      "date": "2026-12-23T23:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news049.png"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167459.html",
       "title": "ドコモ、1月の「dポイント」キャンペーン　青山商事で300万ポイント山分けなど",
@@ -256,17 +278,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/327/01.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/23/news067.html",
-      "title": "イヤーカフ型イヤフォン「HUAWEI FreeClip 2」、三原色を取り入れた新色「カラープレイ」発売",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news067.html",
-      "date": "2026-12-23T04:24:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/23/l_asa_HUAWEI_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167256.html",
       "title": "LINEギフトに「ビックカメラ専用QUOカードPay」、最大2万円分",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2167256.html",
@@ -353,39 +364,6 @@
       "catLabel": "キャンペーン",
       "carrier": "ソフトバンク",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/223/cont0.png"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/23/news065.html",
-      "title": "iPhone Duoを覆わずに守る、ミニマルバンパー型ケース「Arc Pulse」発売　1万9900円から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news065.html",
-      "date": "2026-12-23T02:44:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/23/l_asa_ArcPulse_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/23/news052.html",
-      "title": "約29.6万円のフォルダブルスマホ「Galaxy Z Fold7（512GB）」がAmazonで最大11％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news052.html",
-      "date": "2026-12-23T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/23/l_asa_amazon_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/23/news025.html",
-      "title": "楽天モバイルが一部ユーザーに「バックアップSIM」貸与　ローミング縮小の陰で見えた“もう1つの備え”か",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news025.html",
-      "date": "2026-12-23T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "mvno",
-      "catLabel": "MVNO・格安SIM",
-      "carrier": "楽天モバイル",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/23/cover_news025.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2166854.html",
@@ -978,17 +956,6 @@
       "sourceKey": "docomo",
       "catKey": "device",
       "catLabel": "端末",
-      "carrier": "ドコモ",
-      "image": null
-    },
-    {
-      "id": "docomo-https://www.docomo.ne.jp/support/product_update/hr02/index.html",
-      "title": "「home 5G HR02」のソフトウェアアップデート情報のお知らせ",
-      "link": "https://www.docomo.ne.jp/support/product_update/hr02/index.html",
-      "date": "2026-12-03T01:00:00+00:00",
-      "sourceKey": "docomo",
-      "catKey": "other",
-      "catLabel": "その他",
       "carrier": "ドコモ",
       "image": null
     },
