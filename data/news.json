@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-25T10:06:09.981165+00:00",
+  "generated_at": "2026-12-25T18:35:41.548233+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+      "title": "セカンドストリートで5万4059件のクレカ情報が漏えい　再発行費用は会社負担、お見舞い金も用意へ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+      "date": "2026-12-25T12:13:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news105.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html",
+      "title": "付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html",
+      "date": "2026-12-25T12:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news104.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news102.html",
+      "title": "「INFOBAR ZERO」がAmazonでも発売　3万2780円で分割払いも可能",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news102.html",
+      "date": "2026-12-25T11:39:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news102.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news100.html",
+      "title": "「iPhone Air」再びセール　256GBモデルが21％オフの14万9800円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news100.html",
+      "date": "2026-12-25T09:51:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_amazon_8k4m2p9x185000-01.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168137.html",
       "title": "「楽メール」のセキュリティ強化、「Rakuten Link」からの利用は要アップデート",
@@ -34,6 +78,17 @@
       "catLabel": "キャンペーン",
       "carrier": "ドコモ",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/029/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html",
+      "title": "auの「iPhone 17e（512GB）」がMNPで2年間47円に　2027年1月11日まで",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html",
+      "date": "2026-12-25T08:47:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": "au/KDDI",
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_asa_au_01.jpg"
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news072.html",
