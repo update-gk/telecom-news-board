@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-24T18:34:15.766591+00:00",
+  "generated_at": "2026-12-25T01:11:46.490548+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167845.html",
+      "title": "アマゾン「Prime Video」、27年1月の新着は「マリオ」新作映画や「映画ラストマン」　那須川天心の再起戦など",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167845.html",
+      "date": "2026-12-25T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/845/00.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news062.html",
+      "title": "「INFOBAR ZERO」、3万円台できょう発売　“ネット非対応”の狙いは　深澤直人氏が語る対話観",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news062.html",
+      "date": "2026-12-24T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news062.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167828.html",
       "title": "d払い、1月から全国3地域で還元キャンペーン 最大100％抽選やスタンプ企画",
@@ -322,17 +344,6 @@
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/667/00.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html",
-      "title": "ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約　2027年末までに高速データ通信など提供へ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html",
-      "date": "2026-12-24T04:26:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ソフトバンク",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_SB_01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167646.html",
       "title": "povo、年末年始トッピングを提供　「歳末SALE」「福袋」「povoガチャ おみくじ」など",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2167646.html",
@@ -342,17 +353,6 @@
       "catLabel": "MVNO・格安SIM",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/646/01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html",
-      "title": "合計9ポートに拡張できるカーチャージャー発売　後部座席まで届く巻き取り式ケーブルを2本内蔵",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html",
-      "date": "2026-12-24T03:51:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_MAXWIN_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167477.html",
@@ -408,39 +408,6 @@
       "catLabel": "MVNO・格安SIM",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/604/01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html",
-      "title": "「スマートフォン・オブ・ザ・イヤー2026」開催　ハイエンド／コスパ部門で10機種を選定",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html",
-      "date": "2026-12-24T02:11:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news064.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html",
-      "title": "iPhone Duoでマクドナルド公式アプリにUI崩れや機能制限が多発　折りたたみ時代のアプリ最適化が突きつける課題",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html",
-      "date": "2026-12-24T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/cover_news014.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html",
-      "title": "【3COINS】3850円の「スマホ用サブモニター」　自撮りや動画撮影時も確認しやすい",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html",
-      "date": "2026-12-24T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/24/l_asa_100item_01.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article241/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article241",
@@ -540,17 +507,6 @@
       "catLabel": "その他",
       "carrier": "楽天モバイル",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/270/rakutenm.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167298.html",
-      "title": "ドコモ、「dポイント運用」の初回利用で100ポイント進呈　3月末まで",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167298.html",
-      "date": "2026-12-23T08:06:20+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/298/01.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261223_01/",
