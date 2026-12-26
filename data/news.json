@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-26T09:38:19.576955+00:00",
+  "generated_at": "2026-12-26T17:34:01.283351+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/26/news015.html",
+      "title": "スマホカメラの「シャッター音」を消したいけれど、消されるのも不安かも――2026年を振り返る（6月編）",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/26/news015.html",
+      "date": "2026-12-26T10:06:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/26/cover_news015.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/26/news014.html",
       "title": "ワークマンがTVアニメ版「薬屋のひとりごと」とのコラボウォレットショルダーを発売",
