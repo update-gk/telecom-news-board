@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-26T17:34:01.283351+00:00",
+  "generated_at": "2026-12-26T21:36:51.896219+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168228.html",
+      "title": "Apple Storeで2027年新春初売り、最大4万8000円のギフトカード特典や日本限定「AirTagケース」など",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168228.html",
+      "date": "2026-12-26T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/228/cont0.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167075.html",
+      "title": "ドコモ「dポイント」「d払い」の加盟店拡大、セレッソ大阪やヤマウチセルフに対応",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167075.html",
+      "date": "2026-12-26T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/075/02.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/27/news001.html",
+      "title": "スマホの水冷が“光って見える”時代に　「REDMAGIC 12 Pro」はプロセッサとバッテリーを2系統で冷やす",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/27/news001.html",
+      "date": "2026-12-26T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/27/cover_news001.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/26/news015.html",
       "title": "スマホカメラの「シャッター音」を消したいけれど、消されるのも不安かも――2026年を振り返る（6月編）",
@@ -540,28 +573,6 @@
       "catLabel": "端末",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/704/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167691.html",
-      "title": "ソラコム、グループの契約回線数が1100万に",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167691.html",
-      "date": "2026-12-24T06:24:53+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/691/02.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167635.html",
-      "title": "Back Market、スマホなどの買取額に1500円上乗せ　1台1万5000円以上で",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167635.html",
-      "date": "2026-12-24T04:50:37+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/635/02.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article241/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article241",
