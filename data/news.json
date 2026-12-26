@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-25T18:35:41.548233+00:00",
+  "generated_at": "2026-12-26T01:00:14.021419+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/26/news011.html",
+      "title": "2026年のモバイル業界は「値上げの1年」だった　料金改定、メモリ高騰、残価規制の衝突を総括する",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/26/news011.html",
+      "date": "2026-12-25T21:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "price",
+      "catLabel": "料金プラン",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/26/cover_news011.jpg"
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
       "title": "セカンドストリートで5万4059件のクレカ情報が漏えい　再発行費用は会社負担、お見舞い金も用意へ",
@@ -320,28 +331,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/845/00.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html",
-      "title": "【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ　レッドオーシャンで光る「mineoらしさ」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html",
-      "date": "2026-12-25T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_st52693_optage-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html",
-      "title": "約4.1型カバーディスプレイ搭載　縦折りスマホ「Galaxy Z Flip7（512GB）」がAmazonで最大12％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html",
-      "date": "2026-12-25T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/25/l_asa_amazon_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167828.html",
