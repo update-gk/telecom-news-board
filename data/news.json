@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-27T12:56:42.678832+00:00",
+  "generated_at": "2026-12-27T19:31:55.769142+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2168424.html",
+      "title": "他社スマホでも使えるリモートシャッターが欲しくて「Xiaomi Watch S5 46mm」を買った",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2168424.html",
+      "date": "2026-12-27T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
+      "title": "MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
+      "date": "2026-12-27T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/252/thumb.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2168126.html",
+      "title": "一昨年絶滅した昭和な「ウォッチバンドカレンダー」、2027年はどうする？",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2168126.html",
+      "date": "2026-12-27T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/126/2.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
+      "title": "携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
+      "date": "2026-12-27T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/topic/special/2157507.html",
+      "title": "【連載第3回】「au PAY カード」と「au PAY ゴールドカード」、どっちを選ぶ？　違いとおトク度を比較[Sponsored]",
+      "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2157507.html",
+      "date": "2026-12-27T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "au/KDDI",
+      "image": null
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/27/news014.html",
       "title": "格安ガジェットはあなどれない（特にライト系）――2026年7月を振り返る",
@@ -531,39 +586,6 @@
       "image": null
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
-      "title": "電子チケットの「LivePocket」、委託先への不正アクセスで約1040万件のメアドが漏えいの恐れ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167805.html",
-      "date": "2026-12-24T09:43:21+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/805/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
-      "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
-      "date": "2026-12-24T09:23:28+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/794/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
-      "title": "KDDIがベトナムでオンライン専用プラン「dayup」を提供開始、日本人も使える“ベトナム版povo”",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
-      "date": "2026-12-24T08:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/356/cont1000.jpg"
-    },
-    {
       "id": "au-https://newsroom.kddi.com/news/detail/kddi_nr-1289_4878.html",
       "title": "povoモデルを活用したデジタルモバイルブランド「dayup」をベトナムで提供開始",
       "link": "https://newsroom.kddi.com/news/detail/kddi_nr-1289_4878.html",
@@ -573,28 +595,6 @@
       "catLabel": "MVNO・格安SIM",
       "carrier": "au/KDDI",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
-      "title": "「メルカリモバイル」サービス終了へ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
-      "date": "2026-12-24T07:34:50+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/771/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167697.html",
-      "title": "楽天銀行、1年もの円定期預金の特別金利を年1.90％に引き上げ",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167697.html",
-      "date": "2026-12-24T07:34:48+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "楽天モバイル",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/697/01.jpg"
     },
     {
       "id": "docomo-https://www.docomo.ne.jp/corporate/anatatodocomo/docomoeveryday/article241/index.html?icid=CRP_INFO_to_CRP_CORP_anatatodocomo_docomoeveryday_article241",
