@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-29T17:02:54.432864+00:00",
+  "generated_at": "2026-12-29T23:20:34.758805+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/sim/2168568.html",
+      "title": "「IIJmio」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
+      "link": "https://k-tai.watch.impress.co.jp/docs/sim/2168568.html",
+      "date": "2026-12-29T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/568/001.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/keyword/2168503.html",
+      "title": "【第1027回】パスワード入力は古い？ 証券サイトなどで必須化進む「パスキー」とは",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/keyword/2168503.html",
+      "date": "2026-12-29T22:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/503/00.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/mitsui/2168148.html",
+      "title": "厚さ6.99mm・重さ186gの極薄ボディに全50MPカメラを収めた「motorola signature」",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/mitsui/2168148.html",
+      "date": "2026-12-29T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/148/DSC_6855.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165382.html",
       "title": "記事執筆後も愛用中。2026年買ってよかった「本日の一品」ベスト3",
@@ -245,17 +278,6 @@
       "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/cover_news069.jpg"
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
-      "title": "FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
-      "date": "2026-12-28T08:15:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/l_amazon_m7k2p9q1171400-01.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168612.html",
       "title": "楽天カード、リーベイツ経由の「Appleの初売り」分割払いで＋1.5％還元、最大6％に",
       "link": "https://k-tai.watch.impress.co.jp/docs/news/2168612.html",
@@ -320,17 +342,6 @@
       "catLabel": "キャンペーン",
       "carrier": "楽天モバイル",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/557/001.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news060.html",
-      "title": "100GBを最長5年間備蓄できる　バッテリーレスの防災用Wi-Fiルーター「AN-S117＋」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news060.html",
-      "date": "2026-12-28T06:24:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/l_asa_KEIYO_01.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168543.html",
@@ -485,39 +496,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/225/01.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167744.html",
-      "title": "10代女性の8割超に「推し」、応援する対象で異なる推し活のスタイル　ドコモ調査",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167744.html",
-      "date": "2026-12-26T22:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/744/nttdocomo.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168228.html",
-      "title": "Apple Storeで2027年新春初売り、最大4万8000円のギフトカード特典や日本限定「AirTagケース」など",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168228.html",
-      "date": "2026-12-26T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/228/cont0.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167075.html",
-      "title": "ドコモ「dポイント」「d払い」の加盟店拡大、セレッソ大阪やヤマウチセルフに対応",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167075.html",
-      "date": "2026-12-26T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/075/02.jpg"
     },
     {
       "id": "ymobile-https://www.ymobile.jp/info/press/2026/26122502.html",
