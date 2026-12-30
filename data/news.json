@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-30T13:57:17.994102+00:00",
+  "generated_at": "2026-12-30T21:09:48.387356+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165455.html",
+      "title": "健康アイテムがもう欠かせない2026年のワタシ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165455.html",
+      "date": "2026-12-30T21:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/455/001.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/interview/2168773.html",
+      "title": "「スマホ法」施行1年、小林史明議員に聞く――公式サイトへの外部誘導は手数料なしに、民間の“一歩”も期待",
+      "link": "https://k-tai.watch.impress.co.jp/docs/interview/2168773.html",
+      "date": "2026-12-30T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/773/20.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/sim/2168592.html",
+      "title": "「mineo」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
+      "link": "https://k-tai.watch.impress.co.jp/docs/sim/2168592.html",
+      "date": "2026-12-30T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": null
+    },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/30/news012.html",
       "title": "2026年のスマホ「ベストバイ」 iPhone Duo、Pixel 11 Pro Fold、Xperia 1 VIIIが変えたモバイル体験",
@@ -408,39 +441,6 @@
       "catLabel": "キャンペーン",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/496/01.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/minna/2168424.html",
-      "title": "他社スマホでも使えるリモートシャッターが欲しくて「Xiaomi Watch S5 46mm」を買った",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2168424.html",
-      "date": "2026-12-27T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
-      "title": "MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2168252.html",
-      "date": "2026-12-27T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/252/thumb.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2168126.html",
-      "title": "一昨年絶滅した昭和な「ウォッチバンドカレンダー」、2027年はどうする？",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2168126.html",
-      "date": "2026-12-27T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/126/2.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
