@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-30T05:49:52.868253+00:00",
+  "generated_at": "2026-12-30T13:57:17.994102+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/30/news012.html",
+      "title": "2026年のスマホ「ベストバイ」 iPhone Duo、Pixel 11 Pro Fold、Xperia 1 VIIIが変えたモバイル体験",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/30/news012.html",
+      "date": "2026-12-30T11:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/30/cover_news012.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html",
+      "title": "Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html",
+      "date": "2026-12-30T11:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/30/cover_news019.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168772.html",
+      "title": "Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168772.html",
+      "date": "2026-12-30T09:23:24+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/772/gemini.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168098.html",
       "title": "「au PAY」毎月最大5000ポイントが当たる、auユーザーは最大1万ポイント　山口県の対象店舗で",
@@ -408,17 +441,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/126/2.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
-      "title": "携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2167998.html",
-      "date": "2026-12-27T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": null
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
