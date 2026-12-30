@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-29T23:20:34.758805+00:00",
+  "generated_at": "2026-12-30T05:49:52.868253+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168098.html",
+      "title": "「au PAY」毎月最大5000ポイントが当たる、auユーザーは最大1万ポイント　山口県の対象店舗で",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168098.html",
+      "date": "2026-12-30T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "au/KDDI",
+      "image": null
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/30/news014.html",
+      "title": "【3COINS】3080円の「ウォッチ充電＆ACアダプター」　Apple WatchとUSB Type-C機器を2台同時充電",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/30/news014.html",
+      "date": "2026-12-30T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/30/l_asa_100item_01.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167772.html",
+      "title": "意識するポイント経済圏、10代はPayPay・20代以降は楽天がトップ――MMD研究所調べ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167772.html",
+      "date": "2026-12-30T00:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": "楽天モバイル",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/772/mmd.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/sim/2168568.html",
       "title": "「IIJmio」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
@@ -190,28 +223,6 @@
       "image": null
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/29/news001.html",
-      "title": "「iPhone Duo」のバッテリー消費を抑えるスタンバイモード設定　「充電中のみ」と起動する姿勢を見直そう",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news001.html",
-      "date": "2026-12-28T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news001.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/29/news009.html",
-      "title": "人混み「コミケ109」に挑むKDDIとソフトバンク　ネットワーク品質対策の内容を明らかに",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news009.html",
-      "date": "2026-12-28T21:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news009.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/mobile_catchup/2168194.html",
       "title": "povo2.0のノウハウを活かしたベトナムのモバイルブランド「dayup」を試してみた",
       "link": "https://k-tai.watch.impress.co.jp/docs/column/mobile_catchup/2168194.html",
@@ -221,61 +232,6 @@
       "catLabel": "MVNO・格安SIM",
       "carrier": "au/KDDI",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/194/title.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news074.html",
-      "title": "モトローラの新折りたたみはiPhone Duoより小さい？　日本法人が予告、1月8日発表へ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news074.html",
-      "date": "2026-12-28T12:32:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/cover_news074.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news064.html",
-      "title": "auが「Galaxy Z Flip8（256GB）」を値下げ　MNPだと2年4万9300円に【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news064.html",
-      "date": "2026-12-28T10:12:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "price",
-      "catLabel": "料金プラン",
-      "carrier": "au/KDDI",
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/l_asa_sumaotoku_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html",
-      "title": "サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に　MM総研",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html",
-      "date": "2026-12-28T09:53:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/l_asa_MMsouken_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news071.html",
-      "title": "【ITmedia Mobile25周年祝辞】OPPO：日本専用「Reno A」シリーズへの方針転換が成功、先進技術で驚きも",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news071.html",
-      "date": "2026-12-28T09:37:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/l_st52693_oppo-01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html",
-      "title": "新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html",
-      "date": "2026-12-28T09:15:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/28/cover_news069.jpg"
     },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168612.html",
@@ -465,17 +421,6 @@
       "image": null
     },
     {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/topic/special/2157507.html",
-      "title": "【連載第3回】「au PAY カード」と「au PAY ゴールドカード」、どっちを選ぶ？　違いとおトク度を比較[Sponsored]",
-      "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2157507.html",
-      "date": "2026-12-27T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "au/KDDI",
-      "image": null
-    },
-    {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
       "title": "人事について",
       "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
@@ -485,17 +430,6 @@
       "catLabel": "その他",
       "carrier": "ソフトバンク",
       "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167225.html",
-      "title": "「Amazon 初売り」1月3日9時から　福袋やポイントアップキャンペーンも",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167225.html",
-      "date": "2026-12-27T03:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/225/01.jpg"
     },
     {
       "id": "ymobile-https://www.ymobile.jp/info/press/2026/26122502.html",
