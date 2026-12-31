@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-30T21:09:48.387356+00:00",
+  "generated_at": "2026-12-31T05:51:32.805899+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/fujioka/2168593.html",
+      "title": "スマホへの詐欺電話はなぜ防げない？　番号偽装やSIM悪用の6経路とiPhone／Android別対策を解説",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2168593.html",
+      "date": "2026-12-31T04:44:53+00:00",
+      "sourceKey": "ktai",
+      "catKey": "mvno",
+      "catLabel": "MVNO・格安SIM",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/593/01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html",
+      "title": "オーディオテクニカのワイヤレスイヤフォンが9％オフで3万8000円に　最大45時間再生＆ノイキャン対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html",
+      "date": "2026-12-31T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/31/l_asa_amazon_01.jpg"
+    },
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
+      "title": "Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙　「スマホ・オブ・ザ・イヤー2026」全配点と講評",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
+      "date": "2026-12-31T01:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/31/cover_news011.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168660.html",
+      "title": "Nothing、1月2日から福袋3種類を発売　初売りで「Phone (2a)」が3万3500円に",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168660.html",
+      "date": "2026-12-30T23:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/660/01.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165455.html",
       "title": "健康アイテムがもう欠かせない2026年のワタシ",
@@ -212,39 +256,6 @@
       "image": null
     },
     {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/29/news026.html",
-      "title": "スマホの“器”と“中身”が激変した2026年　折りたたみ元年とAIの進化、5G SA「二強二弱」の現在地",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news026.html",
-      "date": "2026-12-29T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news026.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/29/news022.html",
-      "title": "Amazon整備済み「Galaxy Z Flip6（256GB）」が約8.4万円　約5000万画素カメラ搭載の縦折りスマホ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news022.html",
-      "date": "2026-12-29T01:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "device",
-      "catLabel": "端末",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/29/l_asa_Amazonmoto_01.jpg"
-    },
-    {
-      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/29/news024.html",
-      "title": "個性的なガラケー、紙のカタログ――あの頃を楽しんだ91年生まれ編集者が「スマホ、手に持つのだるい」と感じる今、AIに期待すること",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news024.html",
-      "date": "2026-12-28T23:00:00+00:00",
-      "sourceKey": "itmedia",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://image.itmedia.co.jp/mobile/articles/2612/29/cover_news024.jpg"
-    },
-    {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/sim/2168611.html",
       "title": "「JALモバイル」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
       "link": "https://k-tai.watch.impress.co.jp/docs/sim/2168611.html",
@@ -419,28 +430,6 @@
       "catLabel": "その他",
       "carrier": "楽天モバイル",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/494/rakuten.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168499.html",
-      "title": "モトローラ、1月8日に新製品登場？　Xで「大キクナイ？」と予告",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168499.html",
-      "date": "2026-12-28T02:54:04+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/499/moto.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168496.html",
-      "title": "Pontaパスでローソンのスイーツが割引、55円引きクーポンが毎週5枚もらえる　1月5日から",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168496.html",
-      "date": "2026-12-28T02:49:06+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": null,
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/496/01.png"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
