@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-31T05:51:32.805899+00:00",
+  "generated_at": "2026-12-31T14:12:37.971046+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/31/news014.html",
+      "title": "令和の世の中に「INFOBAR」が復活　ただしその姿は――2026年11月を振り返る",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news014.html",
+      "date": "2026-12-31T10:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2612/31/l_si7101-Monthly-01.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/fujioka/2168593.html",
       "title": "スマホへの詐欺電話はなぜ防げない？　番号偽装やSIM悪用の6経路とiPhone／Android別対策を解説",
