@@ -1,7 +1,18 @@
 {
-  "generated_at": "2027-01-01T06:15:01.413623+00:00",
+  "generated_at": "2027-01-01T17:14:08.447887+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+      "title": "ドコモ、「第103回箱根駅伝」で通信対策強化　5G設備を増強、d払いでの応援施策も",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+      "date": "2027-01-01T15:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/063/04.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168591.html",
       "title": "1月3日開始の「Amazon スマイルSale」、予告品に「iPhone 17 Pro Max」「POCO X8 Pro Max」など",
@@ -430,17 +441,6 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/include/common/p01/images/logo/ktw.l.png"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2167083.html",
-      "title": "ソフトバンク、冬コミ「C109」での電波対策を強化――ミリ波Wi-Fiやスターリンクを活用",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167083.html",
-      "date": "2026-12-28T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ソフトバンク",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/083/w3-2.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
