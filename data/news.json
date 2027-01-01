@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-31T21:16:45.132265+00:00",
+  "generated_at": "2027-01-01T06:15:01.413623+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168591.html",
+      "title": "1月3日開始の「Amazon スマイルSale」、予告品に「iPhone 17 Pro Max」「POCO X8 Pro Max」など",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168591.html",
+      "date": "2027-01-01T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/591/01-1.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168097.html",
+      "title": "「Apple Music」で年始限定のプレイリスト公開、App Storeなどで年始キャンペーン",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168097.html",
+      "date": "2027-01-01T01:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": null
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168668.html",
+      "title": "ドコモSMTBネット銀行、1月1日から円普通預金金利を年0.60％に引き上げ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168668.html",
+      "date": "2027-01-01T00:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ドコモ",
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/668/smtb.jpg"
+    },
+    {
+      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/sim/2168788.html",
+      "title": "「ANAモバイル」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
+      "link": "https://k-tai.watch.impress.co.jp/docs/sim/2168788.html",
+      "date": "2026-12-31T23:00:00+00:00",
+      "sourceKey": "ktai",
+      "catKey": "campaign",
+      "catLabel": "キャンペーン",
+      "carrier": null,
+      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/788/cont0.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168673.html",
       "title": "年頭所感2027：ソフトバンク 宮川 潤一",
@@ -100,6 +144,17 @@
       "catLabel": "その他",
       "carrier": null,
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/818/01-1.jpg"
+    },
+    {
+      "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2027/20270101_01/",
+      "title": "年頭所感",
+      "link": "https://www.softbank.jp/corp/news/press/sbkk/2027/20270101_01/",
+      "date": "2026-12-31T15:00:00+00:00",
+      "sourceKey": "softbank",
+      "catKey": "other",
+      "catLabel": "その他",
+      "carrier": "ソフトバンク",
+      "image": null
     },
     {
       "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2612/31/news023.html",
@@ -386,50 +441,6 @@
       "catLabel": "その他",
       "carrier": "ソフトバンク",
       "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2167/083/w3-2.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2164233.html",
-      "title": "デジタル数字定規・透明スマホ・LED流体キーホルダー、便利さより「触り心地」で選んだ2026年の3品",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2164233.html",
-      "date": "2026-12-28T21:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": null,
-      "image": null
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/column/mobile_catchup/2168194.html",
-      "title": "povo2.0のノウハウを活かしたベトナムのモバイルブランド「dayup」を試してみた",
-      "link": "https://k-tai.watch.impress.co.jp/docs/column/mobile_catchup/2168194.html",
-      "date": "2026-12-28T15:00:00+00:00",
-      "sourceKey": "ktai",
-      "catKey": "mvno",
-      "catLabel": "MVNO・格安SIM",
-      "carrier": "au/KDDI",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/194/title.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168612.html",
-      "title": "楽天カード、リーベイツ経由の「Appleの初売り」分割払いで＋1.5％還元、最大6％に",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168612.html",
-      "date": "2026-12-28T07:53:52+00:00",
-      "sourceKey": "ktai",
-      "catKey": "campaign",
-      "catLabel": "キャンペーン",
-      "carrier": "楽天モバイル",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/612/00.jpg"
-    },
-    {
-      "id": "ktai-https://k-tai.watch.impress.co.jp/docs/news/2168590.html",
-      "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超　ドコモ調査",
-      "link": "https://k-tai.watch.impress.co.jp/docs/news/2168590.html",
-      "date": "2026-12-28T07:52:45+00:00",
-      "sourceKey": "ktai",
-      "catKey": "other",
-      "catLabel": "その他",
-      "carrier": "ドコモ",
-      "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2168/590/nttdocomo.jpg"
     },
     {
       "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261228_01/",
@@ -1330,17 +1341,6 @@
       "sourceKey": "softbank",
       "catKey": "device",
       "catLabel": "端末",
-      "carrier": "ソフトバンク",
-      "image": null
-    },
-    {
-      "id": "softbank-https://www.softbank.jp/corp/news/press/sbkk/2026/20261023_01/",
-      "title": "“ソフトバンク”のモバイル事業20周年や、ブロードバンド事業・でんき事業の周年を記念した「SUPER ARIGATO YEAR」を開催",
-      "link": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261023_01/",
-      "date": "2026-10-22T15:00:00+00:00",
-      "sourceKey": "softbank",
-      "catKey": "other",
-      "catLabel": "その他",
       "carrier": "ソフトバンク",
       "image": null
     },
