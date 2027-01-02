@@ -1,7 +1,18 @@
 {
-  "generated_at": "2027-01-02T05:41:30.901445+00:00",
+  "generated_at": "2027-01-02T13:23:24.908922+00:00",
   "errors": [],
   "articles": [
+    {
+      "id": "itmedia-https://www.itmedia.co.jp/mobile/articles/2701/02/news009.html",
+      "title": "「INFOBAR ZERO」がついに発売　意図通り「ダムフォン」として買った人はどのくらいいるのか？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2701/02/news009.html",
+      "date": "2027-01-02T09:00:00+00:00",
+      "sourceKey": "itmedia",
+      "catKey": "device",
+      "catLabel": "端末",
+      "carrier": null,
+      "image": "https://image.itmedia.co.jp/mobile/articles/2701/02/cover_news009.jpg"
+    },
     {
       "id": "ktai-https://k-tai.watch.impress.co.jp/docs/sim/2168601.html",
       "title": "「イオンモバイル」担当者が語るイチオシポイントをチェック！　MVNOの中の人に聞く「ここがイチオシ！」2026→27",
